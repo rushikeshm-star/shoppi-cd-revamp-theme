@@ -1,0 +1,211 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "Header Group",
+  "sections": {
+    "announcement": {
+      "type": "announcement",
+      "blocks": {
+        "free_shipping_9HRigk": {
+          "type": "free_shipping",
+          "settings": {
+            "icon": "none",
+            "icon_custom": "",
+            "default_message": "Free Shipping for all orders over {fs_amount}",
+            "progress_message": "Only {amount_to_fs} away from free shipping",
+            "success_message": "Congratulations! Your orders are free shipped!",
+            "link": "",
+            "link_new_tab": false,
+            "free_shipping_amount": 50
+          }
+        },
+        "announcement-1": {
+          "type": "announcement",
+          "settings": {
+            "text": "<p>In Season Browse the best in seasonal flavour</p>"
+          }
+        },
+        "announcement_mUnhgD": {
+          "type": "announcement",
+          "settings": {
+            "text": "<p>Offers & Rollbacks Low prices on 100's of items</p>"
+          }
+        },
+        "promo_code_hVafxd": {
+          "type": "promo_code",
+          "settings": {
+            "icon": "none",
+            "icon_custom": "",
+            "text": "Hurry up! 30% OFF Sale Ends Soon {count_down}",
+            "link": "",
+            "link_new_tab": false,
+            "coupon_code": "",
+            "coupon_code_text_light": "",
+            "coupon_code_text_dark": "",
+            "countdown_timezone": "-04:00",
+            "countdown_year": 2026,
+            "countdown_month": "12",
+            "countdown_day": 1,
+            "countdown_hour": "01",
+            "countdown_minute": "00"
+          }
+        }
+      },
+      "block_order": [
+        "free_shipping_9HRigk",
+        "announcement-1",
+        "announcement_mUnhgD",
+        "promo_code_hVafxd"
+      ],
+      "settings": {
+        "announcement_homepage_only": false,
+        "link1": "",
+        "link1_label": "",
+        "link2": "",
+        "link2_label": "",
+        "enable_country_selector": true,
+        "enable_language_selector": false,
+        "bg_color": "#2c2e2d",
+        "text_color": "#e8eee9",
+        "text_type_scale": "small",
+        "read_time": 5
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "columns_YnxDXw": {
+          "type": "columns",
+          "settings": {
+            "title": "",
+            "collection_images": "none",
+            "collection_use_product_image": false,
+            "show_underline": true,
+            "promo_position": "bottom",
+            "promo_min_height": 200,
+            "promo_text_color": "#ffffff",
+            "promo_tint_color": "#000000",
+            "promo_tint_opacity": 20,
+            "promo1_content": "",
+            "promo1_link_url": "",
+            "promo1_text_size": 16,
+            "promo1_text_width": 100,
+            "promo1_text_alignment": "justify-center items-center text-center",
+            "promo2_content": "",
+            "promo2_link_url": "",
+            "promo2_text_size": 16,
+            "promo2_text_width": 100,
+            "promo2_text_alignment": "justify-center items-center text-center",
+            "promo3_content": "",
+            "promo3_link_url": "",
+            "promo3_text_size": 16,
+            "promo3_text_width": 100,
+            "promo3_text_alignment": "justify-center items-center text-center",
+            "badge1_color": "#000000",
+            "badge1_link": "",
+            "badge1_text": "",
+            "badge2_color": "#000000",
+            "badge2_link": "",
+            "badge2_text": "",
+            "badge3_color": "#000000",
+            "badge3_link": "",
+            "badge3_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "columns_YnxDXw"
+      ],
+      "settings": {
+        "mobile_menu_position": "burger-left",
+        "enable_sticky": true,
+        "hide_menu": true,
+        "logo_text": "Various",
+        "logo_text_font": "urbanist_n5",
+        "logo_type_scale": "2",
+        "logo": "shopify://shop_images/LOgo-chuan_a23df9e5-c6ee-4cfe-b59b-592041502f23.avif",
+        "logo_width": 180,
+        "logo_h1": true,
+        "logo_position": "top-left",
+        "enable_search": true,
+        "minimise_search_mobile": true,
+        "minimise_search_desktop": false,
+        "menu": "top-menu-bar",
+        "menu_center": true,
+        "link_toggle": "mobile",
+        "repeat_links": true,
+        "menu_featured_link": "Offers & Rollbacks",
+        "enable_customer_account_component": false,
+        "customer_account_menu": "customer-account-main-menu",
+        "cta_show": false,
+        "cta_icon": "leaf",
+        "cta_label": "In season now!",
+        "cta_link": "",
+        "cta_border_color": "#0d893e",
+        "cta_bg_color": "#0d893e",
+        "cta_text_color": "#ffffff",
+        "bg_color": "#ffffff",
+        "text_color": "#3b3b3b",
+        "accent_color": "#c62020",
+        "desktop_menu_bg_color": "#ffffff",
+        "desktop_menu_text_color": "#3b3b3b",
+        "mobile_menu_bg_color": "#ffffff",
+        "mobile_menu_text_color": "#3b3b3b"
+      }
+    },
+    "drawer_menu_kCRAVL": {
+      "type": "drawer-menu",
+      "blocks": {
+        "drawer_menu_m7URhP": {
+          "type": "drawer_menu",
+          "settings": {
+            "menu_item": "",
+            "view_all_link": "",
+            "view_all_new_tab": false,
+            "view_all_title": "View all",
+            "promo_position": "right",
+            "promo_layout": "vertical",
+            "desktop_image_height": 250,
+            "mobile_image_height": 200
+          }
+        }
+      },
+      "block_order": [
+        "drawer_menu_m7URhP"
+      ],
+      "name": "Drawer menu",
+      "settings": {
+        "menu": "main-menu",
+        "desktop_trigger": "click",
+        "desktop_title": "Menu",
+        "mobile_title": "",
+        "menu_style": "primary",
+        "block_spacing": 20,
+        "show_1st_level_images": "first_product",
+        "show_2nd_level_collection_image": "above",
+        "show_2nd_level_images": "featured",
+        "collection_image_metafield": "",
+        "image_ratio_2nd": "1.777",
+        "enable_mobile": true,
+        "toggle_bg_color": "#1b3a1b",
+        "toggle_text_color": "#ffffff",
+        "toggle_hover_color": "#71be4f",
+        "color_scheme": "1",
+        "color_scheme_dark": "2"
+      }
+    }
+  },
+  "order": [
+    "announcement",
+    "header",
+    "drawer_menu_kCRAVL"
+  ]
+}

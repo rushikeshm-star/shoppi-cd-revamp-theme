@@ -1,0 +1,2105 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_rHwdfJ": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_qREqbk": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/sli-1_1_49a14e53-1504-40cd-a1d1-4e227e6f5d6d.webp",
+            "overlay_opacity": 0,
+            "url": "#",
+            "subheading": "BBQ's made easy",
+            "heading": "A licence to grill!",
+            "heading_size": "h0",
+            "heading_tag": "h2",
+            "text": "<p>Welcome to flavor town</p>",
+            "enlarge_text": true,
+            "highlight_effect": "underline",
+            "text_transform": "none",
+            "button_1_label": "Shop Meat & Fish",
+            "button_1_link": "#",
+            "button_1_new_tab": false,
+            "button_1_style": "btn btn--primary",
+            "button_2_label": "Fresh Vegetables",
+            "button_2_link": "#",
+            "button_2_style": "btn btn--primary",
+            "overlay_position": "justify-center items-center",
+            "overlay_text_align": "text-center",
+            "mob_center_text": true,
+            "promo_1_product": "",
+            "promo_2_product": "",
+            "color_scheme_slide": "none",
+            "color_scheme_slide_dark": "1",
+            "transparent_content_color": "#ffffff",
+            "countdown_show": false,
+            "countdown_end_date": "",
+            "countdown_end_time": "",
+            "countdown_end_text": "",
+            "enlarge_end_text": false,
+            "countdown_hide_on_end": false,
+            "countdown_border_radius": 6,
+            "use_custom_colors": true,
+            "count_color": "#333333",
+            "count_border_color": "",
+            "bg_color": "#fcca2c",
+            "bg_grad": ""
+          }
+        },
+        "slide_rfrEJW": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/sli-3_3_e0c93980-cdbc-4dca-b0b0-329ae9d4ccb5.webp",
+            "overlay_opacity": 0,
+            "url": "#",
+            "subheading": "Shrimply the best",
+            "heading": "Catch of the day!",
+            "heading_size": "h0",
+            "heading_tag": "h2",
+            "text": "<p>Fresh & sustainably caught</p>",
+            "enlarge_text": true,
+            "highlight_effect": "underline",
+            "text_transform": "none",
+            "button_1_label": "Shop Seafood",
+            "button_1_link": "#",
+            "button_1_new_tab": false,
+            "button_1_style": "btn btn--primary",
+            "button_2_label": "",
+            "button_2_link": "#",
+            "button_2_style": "btn btn--primary",
+            "overlay_position": "justify-start items-center",
+            "overlay_text_align": "text-center",
+            "mob_center_text": true,
+            "promo_1_product": "",
+            "promo_2_product": "",
+            "color_scheme_slide": "3",
+            "color_scheme_slide_dark": "2",
+            "transparent_content_color": "#793b3b",
+            "countdown_show": false,
+            "countdown_end_date": "",
+            "countdown_end_time": "",
+            "countdown_end_text": "",
+            "enlarge_end_text": false,
+            "countdown_hide_on_end": false,
+            "countdown_border_radius": 6,
+            "use_custom_colors": false,
+            "count_color": "#ffffff",
+            "count_border_color": "",
+            "bg_color": "#070707",
+            "bg_grad": ""
+          }
+        },
+        "slide_FHY8Ct": {
+          "type": "slide",
+          "settings": {
+            "overlay_opacity": 0,
+            "url": "#",
+            "subheading": "Tasty & authentic",
+            "heading": "A pizza the action!",
+            "heading_size": "h0",
+            "heading_tag": "h2",
+            "text": "<p>Made the traditional way</p>",
+            "enlarge_text": true,
+            "highlight_effect": "underline",
+            "text_transform": "none",
+            "button_1_label": "Shop Cheese & Dairy",
+            "button_1_link": "#",
+            "button_1_new_tab": false,
+            "button_1_style": "btn btn--primary",
+            "button_2_label": "Store Cupboard",
+            "button_2_link": "",
+            "button_2_style": "btn btn--primary",
+            "overlay_position": "justify-start items-center",
+            "overlay_text_align": "text-start",
+            "mob_center_text": true,
+            "promo_1_product": "",
+            "promo_2_product": "",
+            "color_scheme_slide": "none",
+            "color_scheme_slide_dark": "none",
+            "transparent_content_color": "#ffffff",
+            "countdown_show": false,
+            "countdown_end_date": "",
+            "countdown_end_time": "",
+            "countdown_end_text": "",
+            "enlarge_end_text": false,
+            "countdown_hide_on_end": false,
+            "countdown_border_radius": 6,
+            "use_custom_colors": false,
+            "count_color": "#ffffff",
+            "count_border_color": "",
+            "bg_color": "#070707",
+            "bg_grad": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_qREqbk",
+        "slide_rfrEJW",
+        "slide_FHY8Ct"
+      ],
+      "settings": {
+        "autoplay_speed": 6,
+        "pause_on_hover": true,
+        "show_arrows": true,
+        "nav_style": "number_bar",
+        "pagination_color": "#ffffff",
+        "transition": "slide-fade",
+        "fixed_height_desktop": 480,
+        "section_width": "full",
+        "fixed_height_mobile": 420,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "color_scheme": "white",
+        "color_scheme_dark": "white",
+        "tint_color": "#6dae1e",
+        "tint_opacity": 0,
+        "accessibility_info": "",
+        "slider_pause": false,
+        "prevent_animation": true
+      }
+    },
+    "scrolling_promotion_RfFpEc": {
+      "type": "scrolling-promotion",
+      "blocks": {
+        "image_MiUrkT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/1582015726_Logo-chung-nhan-HALAL-HCA-Vietnam_6664337c-be7c-4f7c-9270-7d301caf4dee.jpg",
+            "image_height": 76,
+            "desktop_left_spacing": 0,
+            "desktop_right_spacing": 0,
+            "mobile_left_spacing": 0,
+            "mobile_right_spacing": 0
+          }
+        },
+        "image_mMwgAf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/img-8.avif",
+            "image_height": 76,
+            "desktop_left_spacing": 0,
+            "desktop_right_spacing": 0,
+            "mobile_left_spacing": 0,
+            "mobile_right_spacing": 0
+          }
+        },
+        "image_JjdkpE": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/img.avif",
+            "image_height": 76,
+            "desktop_left_spacing": 0,
+            "desktop_right_spacing": 0,
+            "mobile_left_spacing": 0,
+            "mobile_right_spacing": 0
+          }
+        },
+        "image_WMKCt3": {
+          "type": "image",
+          "settings": {
+            "image_height": 76,
+            "desktop_left_spacing": 0,
+            "desktop_right_spacing": 0,
+            "mobile_left_spacing": 0,
+            "mobile_right_spacing": 0
+          }
+        },
+        "image_xyTVqC": {
+          "type": "image",
+          "settings": {
+            "image_height": 76,
+            "desktop_left_spacing": 0,
+            "desktop_right_spacing": 0,
+            "mobile_left_spacing": 0,
+            "mobile_right_spacing": 0
+          }
+        },
+        "image_xVzAqi": {
+          "type": "image",
+          "settings": {
+            "image_height": 76,
+            "desktop_left_spacing": 0,
+            "desktop_right_spacing": 0,
+            "mobile_left_spacing": 0,
+            "mobile_right_spacing": 0
+          }
+        },
+        "image_9Nrphj": {
+          "type": "image",
+          "settings": {
+            "image_height": 76,
+            "desktop_left_spacing": 0,
+            "desktop_right_spacing": 0,
+            "mobile_left_spacing": 0,
+            "mobile_right_spacing": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_MiUrkT",
+        "image_mMwgAf",
+        "image_JjdkpE",
+        "image_WMKCt3",
+        "image_xyTVqC",
+        "image_xVzAqi",
+        "image_9Nrphj"
+      ],
+      "name": "Scrolling promotion",
+      "settings": {
+        "show_border": false,
+        "time_per_scroll": 20,
+        "direction": "normal",
+        "pause_on_hover": true,
+        "desktop_block_spacing": 60,
+        "mobile_block_spacing": 40,
+        "padding_top": 32,
+        "padding_bottom": 0,
+        "color_scheme": "none",
+        "color_scheme_dark": "none",
+        "prevent_animation": false
+      }
+    },
+    "collection-list": {
+      "type": "collection-list",
+      "blocks": {
+        "collection-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "butchery",
+            "image": "shopify://shop_images/Fruit_and_Vegetables_1_cbac38e3-850c-470b-af38-3e1c93b4a786.webp"
+          }
+        },
+        "collection-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "charcuterie-fromage",
+            "image": "shopify://shop_images/Dairy_3.webp"
+          }
+        },
+        "collection-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "option6-4",
+            "image": "shopify://shop_images/Meat_and_Fish_2.webp"
+          }
+        },
+        "collection_BDhAaX": {
+          "type": "collection",
+          "settings": {
+            "collection": "beverages",
+            "image": "shopify://shop_images/Bakery_1.webp"
+          }
+        },
+        "collection-3": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "ab597d7f-3238-46e5-866a-aeb8739d42dc": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "collection-6": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "1e19a769-1fef-4a39-b92b-a21743df7807": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "6293ae32-73a5-444b-9594-15fb43c8eefe": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "collection_zata6w": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "collection_Lg8PXm": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "collection_rFVhAR": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection-0",
+        "collection-1",
+        "collection-2",
+        "collection_BDhAaX",
+        "collection-3",
+        "ab597d7f-3238-46e5-866a-aeb8739d42dc",
+        "collection-6",
+        "1e19a769-1fef-4a39-b92b-a21743df7807",
+        "6293ae32-73a5-444b-9594-15fb43c8eefe",
+        "collection_zata6w",
+        "collection_Lg8PXm",
+        "collection_rFVhAR"
+      ],
+      "settings": {
+        "title": "Shop Categories",
+        "heading_align": "text-start",
+        "button_label": "All Collections",
+        "button_link": "",
+        "layout": "carousel",
+        "card_size": "small",
+        "use_product_image": false,
+        "circle_image": true,
+        "show_border": false,
+        "show_product_count": true,
+        "color_scheme": "none",
+        "full_width": true
+      }
+    },
+    "featured-collection": {
+      "type": "featured-collection",
+      "blocks": {
+        "collection_E6prKD": {
+          "type": "collection",
+          "settings": {
+            "collection": "beef",
+            "heading": "Top Deals",
+            "tab_image": "shopify://shop_images/20_a090c810-c81c-41b9-98d5-edec5d2c0148.webp",
+            "show_vendor": true,
+            "show_rating": false,
+            "show_quick_view": true,
+            "show_labels_badges": true
+          }
+        },
+        "collection_VV89wV": {
+          "type": "collection",
+          "settings": {
+            "collection": "butchery",
+            "heading": "Deal of the day",
+            "tab_image": "shopify://shop_images/25_b639a3f6-d02a-425c-9aaa-e05f277f1aa9.webp",
+            "show_vendor": true,
+            "show_rating": false,
+            "show_quick_view": true,
+            "show_labels_badges": true
+          }
+        },
+        "collection_qbtXEr": {
+          "type": "collection",
+          "settings": {
+            "collection": "option6-4",
+            "heading": "Best buy",
+            "tab_image": "shopify://shop_images/2148262100.webp",
+            "show_vendor": true,
+            "show_rating": false,
+            "show_quick_view": true,
+            "show_labels_badges": true
+          }
+        }
+      },
+      "block_order": [
+        "collection_E6prKD",
+        "collection_VV89wV",
+        "collection_qbtXEr"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "Hot Deals",
+        "heading_size": "large",
+        "heading_tag": "h2",
+        "heading_align_desktop": "text-start",
+        "heading_align_mobile": "text-center",
+        "highlight_effect": "underline",
+        "text_transform": "capitalize",
+        "show_view_all": true,
+        "view_all_label": "View All",
+        "view_all_position": "above",
+        "view_all_style": "link",
+        "tab_title_size": "base",
+        "tab_title_style": "default",
+        "show_collection_image": true,
+        "bg_image": "shopify://shop_images/bg_pattern_2_5abb206e-2639-49fe-8f03-5bae4087e3cf.webp",
+        "enable_gradient_bg": true,
+        "collection": "",
+        "layout": "carousel",
+        "enable_carousel_desktop": true,
+        "enable_swipe_mobile": true,
+        "autoplay_interval": 4,
+        "show_nav_arrows": true,
+        "card_contain": true,
+        "card_padding_desktop": 12,
+        "card_padding_mobile": 8,
+        "card_bg_light": "#3b82f6",
+        "card_bg_dark": "#323332",
+        "enable_countdown": true,
+        "countdown_text": "Gone in 24 Hours",
+        "countdown_text_size": "lg",
+        "countdown_timezone": "-04:00",
+        "countdown_year": 2027,
+        "countdown_month": "November",
+        "countdown_day": 1,
+        "countdown_hour": "00",
+        "countdown_minute": "00",
+        "show_countdown_border": false,
+        "columns_desktop": 5,
+        "rows_desktop": 2,
+        "block_spacing_desktop": 2,
+        "card_size": "small",
+        "desktop_columns": "5",
+        "mobile_columns": "2",
+        "products_to_show": 16,
+        "show_in_stock": true,
+        "show_compare_button": false,
+        "card_text_align": "left",
+        "card_size_mobile": "small",
+        "block_spacing_mobile": 8,
+        "section_width": "full-width-padded",
+        "padding_top": 32,
+        "padding_bottom": 32,
+        "margin_bottom": 0,
+        "margin_top": 0,
+        "show_divider": false,
+        "color_scheme": "1",
+        "bg_gradient_light": "",
+        "countdown_text_color": "",
+        "countdown_timer_color": "#002b26",
+        "line_border_color": "",
+        "timer_bg_color": "#fce58a",
+        "color_scheme_dark": "1",
+        "bg_gradient_dark": "",
+        "countdown_text_dark": "",
+        "timer_color_dark": "",
+        "line_border_dark": "",
+        "timer_bg_dark": "",
+        "full_width": false
+      }
+    },
+    "image_with_text_CtVhjP": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_XHjfkt": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Fresh Market Specials",
+            "font_size": "medium"
+          }
+        },
+        "heading_dbeEjy": {
+          "type": "heading",
+          "settings": {
+            "heading": "Save More on Kitchen Essentials",
+            "heading_tag": "h2",
+            "heading_size": "h3"
+          }
+        },
+        "text_ercfkP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Stock up on farm-fresh produce and premium meats.</p>",
+            "enlarge_text": false
+          }
+        },
+        "button_EQnMqB": {
+          "type": "button",
+          "settings": {
+            "button_label": "Shop Deals",
+            "button_link": "#",
+            "button_new_tab": false,
+            "button_style": "btn btn--primary"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_XHjfkt",
+        "heading_dbeEjy",
+        "text_ercfkP",
+        "button_EQnMqB"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "image": "shopify://shop_images/Frame_39363_7.webp",
+        "section_width": "full_width_padded",
+        "layout": "overlay",
+        "image_width": 50,
+        "text_align": "text-start",
+        "bg_color": "#4d1727",
+        "content_position": "left",
+        "min_height": 200,
+        "overlay_opacity": 0,
+        "items_columns": "4",
+        "items_icon_size": 48,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "show_section_divider": false,
+        "color_scheme_light": "2",
+        "color_scheme_dark": "1",
+        "css_class": "fresh-market-section"
+      }
+    },
+    "collection_group_eNhQrq": {
+      "type": "collection-group",
+      "blocks": {
+        "item_AWeFkc": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/pexels-michael-burrows-7129155.webp",
+            "subheading": "Doorstep delivery",
+            "heading": "9 for $18",
+            "button_label": "More info",
+            "button_link": "shopify://products/energy-drink-3x-cannet-330ml",
+            "sub_collection_1": "pp5",
+            "sub_image_1": "shopify://shop_images/51149_1.png",
+            "sub_image_1_2": "shopify://shop_images/10b19434-da61-451c-8261-3ab82ac62df3.png",
+            "sub_label_1": "Fruits & Veggies",
+            "sub_collection_2": "option6-6",
+            "sub_image_2": "shopify://shop_images/cate_7_b7bb070c-5b7a-40b5-a381-ce4cf889eef9.avif",
+            "sub_image_2_2": "shopify://shop_images/cate_7.avif",
+            "sub_label_2": "Health Supplement",
+            "sub_collection_3": "",
+            "sub_image_3": "shopify://shop_images/w01_b1ed1516-f597-47ae-ba37-c0feaa195d45.png",
+            "sub_label_3": "",
+            "sub_collection_4": "",
+            "sub_image_4": "shopify://shop_images/Dairy_3.png",
+            "sub_label_4": ""
+          }
+        },
+        "item_CQPA8n": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/single-product-111.webp",
+            "subheading": "Same day delivery",
+            "heading": "Collection title",
+            "button_label": "More info",
+            "button_link": "",
+            "sub_collection_1": "charcuterie-fromage",
+            "sub_image_1": "shopify://shop_images/w01_b1ed1516-f597-47ae-ba37-c0feaa195d45.png",
+            "sub_image_1_2": "shopify://shop_images/image_42.avif",
+            "sub_label_1": "Dairy",
+            "sub_collection_2": "",
+            "sub_label_2": "",
+            "sub_collection_3": "",
+            "sub_label_3": "",
+            "sub_collection_4": "",
+            "sub_label_4": ""
+          }
+        },
+        "item_yzPBfY": {
+          "type": "item",
+          "settings": {
+            "subheading": "Same day delivery",
+            "heading": "Collection title",
+            "button_label": "More info",
+            "button_link": "",
+            "sub_collection_1": "",
+            "sub_label_1": "",
+            "sub_collection_2": "",
+            "sub_label_2": "",
+            "sub_collection_3": "",
+            "sub_label_3": "",
+            "sub_collection_4": "",
+            "sub_label_4": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_AWeFkc",
+        "item_CQPA8n",
+        "item_yzPBfY"
+      ],
+      "name": "Collection group",
+      "settings": {
+        "title": "",
+        "heading_align": "text-start",
+        "view_all_label": "",
+        "view_all_link": "",
+        "layout": "carousel",
+        "color_scheme": "none",
+        "color_scheme_dark": "none",
+        "card_bg_color": "#eeeedf",
+        "sub_bg_color": "#f7f7f0",
+        "subheading_color": "",
+        "show_section_divider": false,
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "featured_product_CYMJjF": {
+      "type": "featured-product",
+      "blocks": {
+        "vendor_sku_showcase": {
+          "type": "vendor-sku",
+          "settings": {
+            "show_vendor": true,
+            "show_sku": false,
+            "show_barcode": false
+          }
+        },
+        "title_TGmQLf": {
+          "type": "title",
+          "settings": {
+            "show_weight": false
+          }
+        },
+        "rating_MUweMy": {
+          "type": "rating",
+          "settings": {}
+        },
+        "countdown_timer_showcase": {
+          "type": "countdown-timer",
+          "settings": {
+            "label": "Sale ends in",
+            "label_color": "#255027",
+            "end_date": "2026-12-31",
+            "end_time": "23:59",
+            "bg_color": "#eeeedf",
+            "text_color": "",
+            "number_bg": "#fce58a",
+            "number_color": "#002b26",
+            "color_scheme": "none"
+          }
+        },
+        "richtext_showcase": {
+          "type": "richtext",
+          "settings": {
+            "richtext": "<ul><li>Premium dairy combo: butter + yogurt in one set</li><li>Butter made from <strong>100% fresh cream</strong></li><li>Yogurt labeled <strong>0.3% milk fat</strong></li></ul>"
+          }
+        },
+        "variant_picker_showcase": {
+          "type": "variant-picker",
+          "settings": {
+            "selector_style": "buttons",
+            "enable_dynamic_availability": true,
+            "show_backorder_text": false,
+            "enable_size_chart": false,
+            "size_chart_variant": "Size",
+            "size_chart_page": ""
+          }
+        },
+        "heading_dietary_showcase": {
+          "type": "heading",
+          "settings": {
+            "heading": "Dietary Fiber",
+            "heading_tag": "h5",
+            "heading_size": "h5",
+            "color_scheme": "none"
+          }
+        },
+        "icon_text_gmo_showcase": {
+          "type": "icon-text",
+          "settings": {
+            "icon_label": "GMO",
+            "label": "Non-GMO",
+            "color_scheme": "none"
+          }
+        },
+        "icon_text_alg_showcase": {
+          "type": "icon-text",
+          "settings": {
+            "icon_label": "ALG",
+            "label": "Allergen free",
+            "color_scheme": "none"
+          }
+        },
+        "icon_text_QaHTBN": {
+          "type": "icon-text",
+          "settings": {
+            "icon_label": "ICON",
+            "label": "Feature",
+            "color_scheme": "none"
+          }
+        },
+        "icon_text_bn3JFw": {
+          "type": "icon-text",
+          "settings": {
+            "icon_label": "ICON",
+            "label": "Feature",
+            "color_scheme": "none"
+          }
+        },
+        "price_aDK4zN": {
+          "type": "price",
+          "settings": {
+            "show_tax_and_shipping": false
+          }
+        },
+        "buy_buttons_UrHye6": {
+          "type": "buy-buttons",
+          "settings": {
+            "show_qty_selector": true,
+            "enable_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        }
+      },
+      "block_order": [
+        "vendor_sku_showcase",
+        "title_TGmQLf",
+        "rating_MUweMy",
+        "countdown_timer_showcase",
+        "richtext_showcase",
+        "variant_picker_showcase",
+        "heading_dietary_showcase",
+        "icon_text_gmo_showcase",
+        "icon_text_alg_showcase",
+        "icon_text_QaHTBN",
+        "icon_text_bn3JFw",
+        "price_aDK4zN",
+        "buy_buttons_UrHye6"
+      ],
+      "settings": {
+        "product": "lait-france-1-0-6m-bouat-400gm-1",
+        "media_ratio": "natural",
+        "media_crop": "center",
+        "enable_video_looping": false,
+        "enable_zoom": true,
+        "zoom_mode": "hover",
+        "hover_zoom": "off",
+        "media_width": 45,
+        "color_scheme": "1",
+        "border_color": "rgba(0,0,0,0)",
+        "bg_color": "rgba(0,0,0,0)"
+      }
+    },
+    "promotion_grid_yBA9qY": {
+      "type": "promotion-grid",
+      "blocks": {
+        "promotion_Y3t94B": {
+          "type": "promotion",
+          "settings": {
+            "image": "shopify://shop_images/food.jpg",
+            "high_priority_image": true,
+            "link_url": "#",
+            "link_new_tab": false,
+            "video_url": "",
+            "video_alt_text": "",
+            "show_sound_control": false,
+            "video_autoplay": true,
+            "enable_overlay": true,
+            "overlay_position": "center",
+            "overlay_opacity": 0,
+            "columns": 1,
+            "rows": 1,
+            "icon": "none",
+            "icon_custom_name": "",
+            "icon_size": 45,
+            "subtitle": "Biggest Monthly Savings",
+            "title": "",
+            "title_size": "h3",
+            "text": "<h2><strong>Earn Cashback Every Time<br/> [You Order Online]</strong></h2>",
+            "text_size": "",
+            "highlight_effect": "underline",
+            "text_transform": "none",
+            "button_label": "Order Now Today!",
+            "button_link": "#",
+            "button_new_tab": false,
+            "button_style": "btn btn--primary",
+            "content_alignment": "center",
+            "sale_label_line1": "",
+            "sale_label_line1_size": "",
+            "sale_label_line2": "",
+            "sale_label_line2_size": "",
+            "sale_label_line3": "",
+            "sale_label_line3_size": "",
+            "sale_label_position": "top-left",
+            "sale_label_style": "badge",
+            "sale_label_bg_color": "#e8eee9",
+            "sale_label_text_color": "#ffffff",
+            "block_color_scheme": "none"
+          }
+        }
+      },
+      "block_order": [
+        "promotion_Y3t94B"
+      ],
+      "name": "Promotion grid",
+      "settings": {
+        "title": "Promotion grid",
+        "heading_align": "text-start",
+        "button_label": "",
+        "button_link": "",
+        "gallery_cols_max": 4,
+        "mobile_carousel": false,
+        "gallery_cols_min": "1",
+        "fixed_height_desktop": 190,
+        "fixed_height_mobile": 280,
+        "color_scheme": "default"
+      }
+    },
+    "collection_list_rERhND": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_K9EzAQ": {
+          "type": "collection",
+          "settings": {
+            "collection": "vins-blancs",
+            "image": "shopify://shop_images/Preservatives_Free.webp"
+          }
+        },
+        "collection_EbB3R3": {
+          "type": "collection",
+          "settings": {
+            "collection": "option6-13",
+            "image": "shopify://shop_images/Vegan_104742c2-6845-4525-b61a-aa7ff7bf39fe.webp"
+          }
+        },
+        "collection_rRHLbY": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "collection_pxc3Tw": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "collection_JLVGLy": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "collection_zTpHqM": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "collection_CxYdJH": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "collection_UwF8K9": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "collection_pK6MJJ": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "collection_8kT3tL": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_K9EzAQ",
+        "collection_EbB3R3",
+        "collection_rRHLbY",
+        "collection_pxc3Tw",
+        "collection_JLVGLy",
+        "collection_zTpHqM",
+        "collection_CxYdJH",
+        "collection_UwF8K9",
+        "collection_pK6MJJ",
+        "collection_8kT3tL"
+      ],
+      "name": "Collection list",
+      "settings": {
+        "title": "Shop By Dietary Need",
+        "heading_align": "text-center",
+        "button_label": "",
+        "button_link": "",
+        "layout": "carousel",
+        "card_size": "medium",
+        "use_product_image": false,
+        "circle_image": true,
+        "show_border": true,
+        "show_product_count": false,
+        "color_scheme": "none",
+        "full_width": true
+      }
+    },
+    "promotional_collections_KLWf8V": {
+      "type": "promotional-collections",
+      "blocks": {
+        "promotional_collection_bE6xyR": {
+          "type": "promotional_collection",
+          "settings": {
+            "collection": "pp2",
+            "show_vendor": true,
+            "show_product_rating": true,
+            "show_quick_view_button": true,
+            "show_labels_badges": true,
+            "enable_promotion": true,
+            "desktop_promotion_position": "left",
+            "enable_sticky_promotion_desktop": false,
+            "product": "",
+            "image": "shopify://shop_images/svg_xmlns_httpwww.w3.org2000svg_id_15_1.webp",
+            "link": "",
+            "open_new_tab": false,
+            "video_url": "",
+            "video_alt_text": "",
+            "show_sound_control": false,
+            "enable_video_autoplay": true,
+            "overlay_opacity": 0,
+            "overlay_content_alignment": "center",
+            "overlay_content_position": "bottom",
+            "desktop_promotion_ratio": "responsive",
+            "desktop_promotion_width": 280,
+            "mobile_promotion_height": 200,
+            "heading": "Premium Meat & Poultry for everyday Cooking",
+            "promo_heading_size": "h4",
+            "text": "",
+            "text_size": "",
+            "highlight_effect": "underline",
+            "text_transform": "none",
+            "button_label": "Shop All",
+            "button_link": "",
+            "button_new_tab": false,
+            "button_style": "link",
+            "color_scheme": "none",
+            "color_scheme_dark": "none"
+          }
+        },
+        "promotional_collection_z36hAT": {
+          "type": "promotional_collection",
+          "settings": {
+            "collection": "",
+            "show_vendor": true,
+            "show_product_rating": true,
+            "show_quick_view_button": true,
+            "show_labels_badges": true,
+            "enable_promotion": true,
+            "desktop_promotion_position": "left",
+            "enable_sticky_promotion_desktop": false,
+            "product": "",
+            "link": "",
+            "open_new_tab": false,
+            "video_url": "",
+            "video_alt_text": "",
+            "show_sound_control": false,
+            "enable_video_autoplay": true,
+            "overlay_opacity": 0,
+            "overlay_content_alignment": "center",
+            "overlay_content_position": "bottom",
+            "desktop_promotion_ratio": "responsive",
+            "desktop_promotion_width": 280,
+            "mobile_promotion_height": 200,
+            "heading": "Premium Meat & Poultry for Everyday Cooking",
+            "promo_heading_size": "h4",
+            "text": "",
+            "text_size": "",
+            "highlight_effect": "underline",
+            "text_transform": "none",
+            "button_label": "Shop All",
+            "button_link": "",
+            "button_new_tab": false,
+            "button_style": "link",
+            "color_scheme": "none",
+            "color_scheme_dark": "none"
+          }
+        },
+        "promotional_collection_rPWep7": {
+          "type": "promotional_collection",
+          "settings": {
+            "collection": "",
+            "show_vendor": true,
+            "show_product_rating": true,
+            "show_quick_view_button": true,
+            "show_labels_badges": true,
+            "enable_promotion": true,
+            "desktop_promotion_position": "left",
+            "enable_sticky_promotion_desktop": false,
+            "product": "",
+            "link": "",
+            "open_new_tab": false,
+            "video_url": "",
+            "video_alt_text": "",
+            "show_sound_control": false,
+            "enable_video_autoplay": true,
+            "overlay_opacity": 0,
+            "overlay_content_alignment": "center",
+            "overlay_content_position": "bottom",
+            "desktop_promotion_ratio": "responsive",
+            "desktop_promotion_width": 280,
+            "mobile_promotion_height": 200,
+            "heading": "Premium Meat & Poultry for Everyday Cooking",
+            "promo_heading_size": "h4",
+            "text": "",
+            "text_size": "",
+            "highlight_effect": "underline",
+            "text_transform": "none",
+            "button_label": "Shop All",
+            "button_link": "",
+            "button_new_tab": false,
+            "button_style": "link",
+            "color_scheme": "none",
+            "color_scheme_dark": "none"
+          }
+        },
+        "promotional_collection_9VWMnh": {
+          "type": "promotional_collection",
+          "settings": {
+            "collection": "",
+            "show_vendor": true,
+            "show_product_rating": true,
+            "show_quick_view_button": true,
+            "show_labels_badges": true,
+            "enable_promotion": true,
+            "desktop_promotion_position": "left",
+            "enable_sticky_promotion_desktop": false,
+            "product": "",
+            "link": "",
+            "open_new_tab": false,
+            "video_url": "",
+            "video_alt_text": "",
+            "show_sound_control": false,
+            "enable_video_autoplay": true,
+            "overlay_opacity": 0,
+            "overlay_content_alignment": "center",
+            "overlay_content_position": "bottom",
+            "desktop_promotion_ratio": "responsive",
+            "desktop_promotion_width": 280,
+            "mobile_promotion_height": 200,
+            "heading": "Premium Meat For  Cooking",
+            "promo_heading_size": "h4",
+            "text": "",
+            "text_size": "",
+            "highlight_effect": "underline",
+            "text_transform": "none",
+            "button_label": "Shop All",
+            "button_link": "",
+            "button_new_tab": false,
+            "button_style": "link",
+            "color_scheme": "none",
+            "color_scheme_dark": "none"
+          }
+        },
+        "promotional_collection_Lw8CYF": {
+          "type": "promotional_collection",
+          "settings": {
+            "collection": "",
+            "show_vendor": true,
+            "show_product_rating": true,
+            "show_quick_view_button": true,
+            "show_labels_badges": true,
+            "enable_promotion": true,
+            "desktop_promotion_position": "left",
+            "enable_sticky_promotion_desktop": false,
+            "product": "",
+            "link": "",
+            "open_new_tab": false,
+            "video_url": "",
+            "video_alt_text": "",
+            "show_sound_control": false,
+            "enable_video_autoplay": true,
+            "overlay_opacity": 0,
+            "overlay_content_alignment": "center",
+            "overlay_content_position": "bottom",
+            "desktop_promotion_ratio": "responsive",
+            "desktop_promotion_width": 280,
+            "mobile_promotion_height": 200,
+            "heading": "Premium Poultry for Everyday Cooking",
+            "promo_heading_size": "h4",
+            "text": "",
+            "text_size": "",
+            "highlight_effect": "underline",
+            "text_transform": "none",
+            "button_label": "Shop All",
+            "button_link": "",
+            "button_new_tab": false,
+            "button_style": "link",
+            "color_scheme": "none",
+            "color_scheme_dark": "none"
+          }
+        }
+      },
+      "block_order": [
+        "promotional_collection_bE6xyR",
+        "promotional_collection_z36hAT",
+        "promotional_collection_rPWep7",
+        "promotional_collection_9VWMnh",
+        "promotional_collection_Lw8CYF"
+      ],
+      "name": "Promotional collections",
+      "settings": {
+        "subheading": "",
+        "heading": "Fresh Picks You'll Love",
+        "heading_size": "medium",
+        "heading_tag": "h2",
+        "highlight_effect": "underline",
+        "text_transform": "none",
+        "heading_align_desktop": "text-start",
+        "heading_align_mobile": "text-center",
+        "view_all_label": "View All",
+        "view_all_position": "above",
+        "view_all_style": "link",
+        "tab_title_size": "medium",
+        "tab_title_style": "default",
+        "show_collection_image": true,
+        "enable_carousel_desktop": false,
+        "enable_swipe_mobile": false,
+        "autoplay_every": 0,
+        "show_navigation_arrows": true,
+        "show_product_card_background": false,
+        "desktop_columns": 5,
+        "desktop_rows": 1,
+        "desktop_gap": 12,
+        "mobile_columns": "2",
+        "mobile_gap": 8,
+        "section_width": "full",
+        "padding_top": 48,
+        "padding_bottom": 0,
+        "show_section_divider": false,
+        "color_scheme": "none",
+        "color_scheme_dark": "none"
+      }
+    },
+    "text_columns_with_icons_APc8rA": {
+      "type": "text-columns-with-icons",
+      "blocks": {
+        "column_89Rjgq": {
+          "type": "column",
+          "settings": {
+            "icon": "credit_card",
+            "use_another_icon": "",
+            "heading": "Payment only online",
+            "heading_link": "",
+            "open_new_tab": false,
+            "heading_size": "medium",
+            "text": "<p>Add details on availability, style, or even provide a review.</p>",
+            "highlight_effect": "underline",
+            "text_transform": "none"
+          }
+        },
+        "column_Fxtcz9": {
+          "type": "column",
+          "settings": {
+            "icon": "chat_bubble",
+            "use_another_icon": "",
+            "heading": "New stocks and sales",
+            "heading_link": "",
+            "open_new_tab": false,
+            "heading_size": "medium",
+            "text": "<p>Add details on availability, style, or even provide a review.</p>",
+            "highlight_effect": "underline",
+            "text_transform": "none"
+          }
+        },
+        "column_mFtc8g": {
+          "type": "column",
+          "settings": {
+            "icon": "dollar_sign",
+            "use_another_icon": "",
+            "heading": "Quality assurance",
+            "heading_link": "",
+            "open_new_tab": false,
+            "heading_size": "medium",
+            "text": "<p>Add details on availability, style, or even provide a review.</p>",
+            "highlight_effect": "underline",
+            "text_transform": "none"
+          }
+        },
+        "column_NfkHDg": {
+          "type": "column",
+          "settings": {
+            "icon": "truck",
+            "use_another_icon": "",
+            "heading": "Delivery from 1 hour",
+            "heading_link": "",
+            "open_new_tab": false,
+            "heading_size": "medium",
+            "text": "<p>Add details on availability, style, or even provide a review.</p>",
+            "highlight_effect": "underline",
+            "text_transform": "none"
+          }
+        }
+      },
+      "block_order": [
+        "column_89Rjgq",
+        "column_Fxtcz9",
+        "column_mFtc8g",
+        "column_NfkHDg"
+      ],
+      "name": "Text columns with icons",
+      "settings": {
+        "heading": "",
+        "heading_size": "medium",
+        "heading_tag": "h2",
+        "highlight_effect": "underline",
+        "text_transform": "none",
+        "line_and_border": "vertical",
+        "content_alignment": "text-center",
+        "icon_position": "above",
+        "icon_size": 36,
+        "enable_carousel_desktop": true,
+        "enable_swipe_mobile": false,
+        "autoplay": 0,
+        "show_arrows": false,
+        "desktop_columns": 4,
+        "section_height": "medium",
+        "block_spacing": 40,
+        "mobile_columns": "2",
+        "mobile_section_height": "small",
+        "mobile_block_spacing": 24,
+        "section_width": "full",
+        "padding_top": 52,
+        "padding_bottom": 52,
+        "show_section_divider": false,
+        "color_scheme": "none",
+        "column_bg_light": "",
+        "icon_color_light": "",
+        "color_scheme_dark": "2",
+        "column_bg_dark": "",
+        "icon_color_dark": "",
+        "prevent_animation": false
+      }
+    },
+    "multi_column_dTzqjc": {
+      "type": "multi-column",
+      "blocks": {
+        "column_EDBHBn": {
+          "type": "column",
+          "settings": {
+            "enable_media": true,
+            "video_shopify": "shopify://files/videos/ef8482f4d500497d834527778e38d509.HD-1080p-4.8Mbps-84606739.mp4",
+            "media_scale": 100,
+            "heading": "All Groceries",
+            "text": "<p>Sourced for Flavor</p>",
+            "button_label": "shop now",
+            "button_link": "shopify://products/disinfectant-no-22-100ml-1"
+          }
+        },
+        "column_AEgWUy": {
+          "type": "column",
+          "settings": {
+            "enable_media": true,
+            "video_shopify": "shopify://files/videos/402cde111de4405cb2936d8bd95ab285.HD-720p-3.0Mbps-85233811.mp4",
+            "media_scale": 100,
+            "heading": "Column",
+            "text": "<p>Pair text with an image to focus on a product, collection or blog post. Add details on availability, style, or even provide a review.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_EDBHBn",
+        "column_AEgWUy"
+      ],
+      "name": "Multi-column",
+      "settings": {
+        "title": "",
+        "heading_align": "text-start",
+        "button_label": "",
+        "button_link": "#",
+        "layout": "grid",
+        "column_size": "large",
+        "column_align": "left",
+        "media_align": "text-center",
+        "image_ratio": "natural",
+        "color_scheme": "3",
+        "button_style": "btn btn--primary"
+      }
+    },
+    "collection_list_group_MzeHfF": {
+      "type": "collection-list-group",
+      "blocks": {
+        "collection_item_acKzck": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "",
+            "heading": "Fruit & Vegetables",
+            "text_1": "Fruit",
+            "text_2": "Vegetables",
+            "text_3": "Salad",
+            "text_4": "Processed",
+            "button_label": "Shop all",
+            "button_link": "#"
+          }
+        },
+        "collection_item_3qNRx7": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "",
+            "heading": "Meat & Fish",
+            "text_1": "Meat & Poultry",
+            "text_2": "Fish & Seafood",
+            "text_3": "Frozen products",
+            "text_4": "Processed food",
+            "button_label": "Shop all",
+            "button_link": ""
+          }
+        },
+        "collection_item_DpiCjy": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "",
+            "image": "shopify://shop_images/Pantry_Staples_1_62d57cdc-e0ff-4a74-91fc-8936fbd67fb1.avif",
+            "heading": "Pantry Staples",
+            "text_1": "Rice, Pasta ...",
+            "text_2": "Spices",
+            "text_3": "Ingredients",
+            "text_4": "Snacks",
+            "button_label": "Shop all",
+            "button_link": ""
+          }
+        },
+        "collection_item_jtKEED": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "",
+            "image": "shopify://shop_images/Dairy_Everyday_4.avif",
+            "heading": "Dairy Everyday",
+            "text_1": "Milk & cream",
+            "text_2": "Yogurt",
+            "text_3": "Butter & cheese",
+            "text_4": "Eggs",
+            "button_label": "Shop all",
+            "button_link": ""
+          }
+        },
+        "collection_item_y8xXWL": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "",
+            "heading": "Bakery Goodness",
+            "text_1": "Breads",
+            "text_2": "Cookies",
+            "text_3": "Freshly baked",
+            "text_4": "",
+            "button_label": "Shop all",
+            "button_link": ""
+          }
+        },
+        "collection_item_YPjVAn": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "",
+            "heading": "Beverages",
+            "text_1": "Coffee & tea",
+            "text_2": "Juice & Soda",
+            "text_3": "Beer",
+            "text_4": "Wine",
+            "button_label": "Shop all",
+            "button_link": ""
+          }
+        },
+        "collection_item_hRme9L": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "",
+            "heading": "Beverages",
+            "text_1": "Coffee & tea",
+            "text_2": "Juice & Soda",
+            "text_3": "Beer",
+            "text_4": "Wine",
+            "button_label": "Shop all",
+            "button_link": ""
+          }
+        },
+        "collection_item_xGrik3": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "",
+            "heading": "Beverages",
+            "text_1": "Coffee & tea",
+            "text_2": "Juice & Soda",
+            "text_3": "Beer",
+            "text_4": "Wine",
+            "button_label": "Shop all",
+            "button_link": ""
+          }
+        },
+        "collection_item_qRHMRW": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "",
+            "heading": "Beverages",
+            "text_1": "Coffee & tea",
+            "text_2": "Juice & Soda",
+            "text_3": "Beer",
+            "text_4": "Wine",
+            "button_label": "Shop all",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_item_acKzck",
+        "collection_item_3qNRx7",
+        "collection_item_DpiCjy",
+        "collection_item_jtKEED",
+        "collection_item_y8xXWL",
+        "collection_item_YPjVAn",
+        "collection_item_hRme9L",
+        "collection_item_xGrik3",
+        "collection_item_qRHMRW"
+      ],
+      "name": "Collection list-group",
+      "settings": {
+        "title": "Shop conveniently in Various supermarket",
+        "heading_align": "text-center",
+        "display_type": "carousel",
+        "items_per_row_desktop": 6,
+        "items_per_row_tablet": 3,
+        "items_per_row_mobile": 2,
+        "image_ratio": "16-9",
+        "gap": 12,
+        "autoplay_every": 6,
+        "show_navigation_arrows": true,
+        "section_bg_color": "rgba(0,0,0,0)",
+        "section_text_color": "#111111",
+        "card_bg_color": "#eeeedf",
+        "card_border_color": "rgba(0,0,0,0)",
+        "card_title_color": "#111111",
+        "card_text_color": "#454a4a",
+        "button_text_color": "#003912",
+        "button_bg_color": "rgba(0,0,0,0)",
+        "button_border_color": "rgba(0,0,0,0)",
+        "button_hover_bg_color": "#1f6d10",
+        "full_width": true,
+        "css_class": "supermarket-section"
+      }
+    },
+    "image_with_text_zXaDA7": {
+      "type": "image-with-text",
+      "blocks": {
+        "subheading_yYRTaF": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "Subheading",
+            "font_size": "medium"
+          }
+        },
+        "heading_6efbmE": {
+          "type": "heading",
+          "settings": {
+            "heading": "Image with text",
+            "heading_tag": "h2",
+            "heading_size": "h3"
+          }
+        },
+        "text_KWqKMb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>",
+            "enlarge_text": false
+          }
+        },
+        "list_item_RKJQMQ": {
+          "type": "list_item",
+          "settings": {
+            "icon": "check_mark_in_circle",
+            "custom_icon": "shopify://shop_images/Premium_Quality1.svg",
+            "heading": "Premium quality"
+          }
+        },
+        "list_item_Nghhme": {
+          "type": "list_item",
+          "settings": {
+            "icon": "leaf",
+            "custom_icon": "shopify://shop_images/Farm_Fresh.png",
+            "heading": "Farm fresh"
+          }
+        },
+        "list_item_GrB8mU": {
+          "type": "list_item",
+          "settings": {
+            "icon": "dollar_sign",
+            "custom_icon": "shopify://shop_images/Ketogenic_diet.png",
+            "heading": "Ketogenic diet"
+          }
+        },
+        "list_item_qrHMke": {
+          "type": "list_item",
+          "settings": {
+            "icon": "leaf",
+            "custom_icon": "shopify://shop_images/Farm_Fresh2.png",
+            "heading": "Farm fresh"
+          }
+        },
+        "list_item_8F6Niy": {
+          "type": "list_item",
+          "settings": {
+            "icon": "award",
+            "custom_icon": "shopify://shop_images/High_protein.png",
+            "heading": "High protein"
+          }
+        },
+        "list_item_Dp68pe": {
+          "type": "list_item",
+          "settings": {
+            "icon": "check_mark",
+            "custom_icon": "shopify://shop_images/Allergen_free.png",
+            "heading": "Allergen free"
+          }
+        },
+        "list_item_FkQmR8": {
+          "type": "list_item",
+          "settings": {
+            "icon": "return",
+            "custom_icon": "shopify://shop_images/No_Chemicals.png",
+            "heading": "No chemicals"
+          }
+        },
+        "list_item_FEW97p": {
+          "type": "list_item",
+          "settings": {
+            "icon": "gift",
+            "custom_icon": "shopify://shop_images/Orange_juice_546e4de0-0d93-4d24-bb7f-881aeda57540.png",
+            "heading": "Orange juice"
+          }
+        },
+        "button_RFRGbH": {
+          "type": "button",
+          "settings": {
+            "button_label": "Learn more",
+            "button_link": "#",
+            "button_new_tab": true,
+            "button_style": "btn btn--primary"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_yYRTaF",
+        "heading_6efbmE",
+        "text_KWqKMb",
+        "list_item_RKJQMQ",
+        "list_item_Nghhme",
+        "list_item_GrB8mU",
+        "list_item_qrHMke",
+        "list_item_8F6Niy",
+        "list_item_Dp68pe",
+        "list_item_FkQmR8",
+        "list_item_FEW97p",
+        "button_RFRGbH"
+      ],
+      "name": "Image with text and list",
+      "settings": {
+        "image": "shopify://shop_images/pexels-gustavo-fring-3985061_d2487404-b33e-4cfa-8a58-c3031fee7554.webp",
+        "section_width": "full_width_padded",
+        "layout": "image_right",
+        "image_width": 50,
+        "text_align": "text-center",
+        "bg_color": "rgba(0,0,0,0)",
+        "content_position": "center",
+        "min_height": 400,
+        "overlay_opacity": 20,
+        "items_columns": "4",
+        "items_icon_size": 48,
+        "padding_top": 0,
+        "padding_bottom": 32,
+        "show_section_divider": false,
+        "color_scheme_light": "1",
+        "color_scheme_dark": "none",
+        "css_class": "image-with-text-section"
+      }
+    },
+    "highlighted_product_set_8tLNCE": {
+      "type": "highlighted-product-set",
+      "blocks": {
+        "highlight_Pprb6b": {
+          "type": "highlight",
+          "settings": {
+            "image": "shopify://shop_images/wwwwwwd.webp",
+            "desktop_col_width": 1,
+            "desktop_row_height": 1,
+            "mobile_col_width": "2",
+            "mobile_row_height": "2",
+            "product_1": "",
+            "hotspot_desktop_x_1": 45,
+            "hotspot_desktop_y_1": 50,
+            "hotspot_mobile_x_1": 49,
+            "hotspot_mobile_y_1": 47,
+            "product_2": "",
+            "hotspot_desktop_x_2": 53,
+            "hotspot_desktop_y_2": 27,
+            "hotspot_mobile_x_2": 54,
+            "hotspot_mobile_y_2": 25,
+            "product_3": "",
+            "hotspot_desktop_x_3": 64,
+            "hotspot_desktop_y_3": 50,
+            "hotspot_mobile_x_3": 64,
+            "hotspot_mobile_y_3": 50
+          }
+        },
+        "highlight_qdCxkz": {
+          "type": "highlight",
+          "settings": {
+            "image": "shopify://shop_images/wwww.webp",
+            "desktop_col_width": 2,
+            "desktop_row_height": 1,
+            "mobile_col_width": "2",
+            "mobile_row_height": "2",
+            "product_1": "",
+            "hotspot_desktop_x_1": 45,
+            "hotspot_desktop_y_1": 50,
+            "hotspot_mobile_x_1": 49,
+            "hotspot_mobile_y_1": 47,
+            "product_2": "",
+            "hotspot_desktop_x_2": 53,
+            "hotspot_desktop_y_2": 27,
+            "hotspot_mobile_x_2": 54,
+            "hotspot_mobile_y_2": 25,
+            "product_3": "",
+            "hotspot_desktop_x_3": 64,
+            "hotspot_desktop_y_3": 50,
+            "hotspot_mobile_x_3": 64,
+            "hotspot_mobile_y_3": 50
+          }
+        },
+        "highlight_HfRMyh": {
+          "type": "highlight",
+          "settings": {
+            "image": "shopify://shop_images/ssssssssw.avif",
+            "desktop_col_width": 1,
+            "desktop_row_height": 1,
+            "mobile_col_width": "2",
+            "mobile_row_height": "2",
+            "product_1": "",
+            "hotspot_desktop_x_1": 45,
+            "hotspot_desktop_y_1": 50,
+            "hotspot_mobile_x_1": 49,
+            "hotspot_mobile_y_1": 47,
+            "product_2": "",
+            "hotspot_desktop_x_2": 53,
+            "hotspot_desktop_y_2": 27,
+            "hotspot_mobile_x_2": 54,
+            "hotspot_mobile_y_2": 25,
+            "product_3": "",
+            "hotspot_desktop_x_3": 64,
+            "hotspot_desktop_y_3": 50,
+            "hotspot_mobile_x_3": 64,
+            "hotspot_mobile_y_3": 50
+          }
+        },
+        "highlight_3RVBc9": {
+          "type": "highlight",
+          "settings": {
+            "image": "shopify://shop_images/sssssssssssssss.webp",
+            "desktop_col_width": 4,
+            "desktop_row_height": 1,
+            "mobile_col_width": "2",
+            "mobile_row_height": "2",
+            "product_1": "",
+            "hotspot_desktop_x_1": 45,
+            "hotspot_desktop_y_1": 50,
+            "hotspot_mobile_x_1": 49,
+            "hotspot_mobile_y_1": 47,
+            "product_2": "",
+            "hotspot_desktop_x_2": 53,
+            "hotspot_desktop_y_2": 27,
+            "hotspot_mobile_x_2": 54,
+            "hotspot_mobile_y_2": 25,
+            "product_3": "",
+            "hotspot_desktop_x_3": 64,
+            "hotspot_desktop_y_3": 50,
+            "hotspot_mobile_x_3": 64,
+            "hotspot_mobile_y_3": 50
+          }
+        }
+      },
+      "block_order": [
+        "highlight_Pprb6b",
+        "highlight_qdCxkz",
+        "highlight_HfRMyh",
+        "highlight_3RVBc9"
+      ],
+      "name": "Highlighted product set",
+      "settings": {
+        "subheading": "Fresh Ingredients, Better Prices",
+        "heading": "Fresh. Flavorful. Everyday.",
+        "heading_size": "medium",
+        "heading_tag": "h2",
+        "heading_align": "text-center",
+        "highlight_effect": "underline",
+        "text_transform": "none",
+        "show_vendor": true,
+        "show_rating": false,
+        "desktop_cols": 4,
+        "block_spacing_desktop": 4,
+        "row_height_desktop": 350,
+        "enable_swipe_mobile": false,
+        "block_spacing_mobile": 8,
+        "row_height_mobile": 80,
+        "section_width": "full-width",
+        "padding_top": 28,
+        "padding_bottom": 0,
+        "show_divider": false,
+        "color_scheme": "none",
+        "hotspot_color_light": "#ffffff",
+        "card_bg_light": "",
+        "color_scheme_dark": "none",
+        "hotspot_color_dark": "#002b26",
+        "card_bg_dark": ""
+      }
+    },
+    "stats_counter_bnrzxn": {
+      "type": "stats-counter",
+      "blocks": {
+        "stat_item_pFKA99": {
+          "type": "stat_item",
+          "settings": {
+            "icon": "badge-check",
+            "icon_color": "#ffffff",
+            "heading": "Quality at fair prices",
+            "heading_color": "#ffffff",
+            "text": "From farmers to supermarket hits",
+            "text_color": "#ffffff"
+          }
+        },
+        "stat_item_QAJhwe": {
+          "type": "stat_item",
+          "settings": {
+            "icon": "leaf",
+            "icon_color": "#ffffff",
+            "heading": "100% satisfaction",
+            "heading_color": "#ffffff",
+            "text": "Not happy? Refund granted!",
+            "text_color": "#ffffff"
+          }
+        },
+        "stat_item_wATtxp": {
+          "type": "stat_item",
+          "settings": {
+            "icon": "shield-check",
+            "icon_color": "#ffffff",
+            "heading": "Best online food shop",
+            "heading_color": "#ffffff",
+            "text": "Award-winning in 2024",
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "stat_item_pFKA99",
+        "stat_item_QAJhwe",
+        "stat_item_wATtxp"
+      ],
+      "name": "Stats counter",
+      "settings": {
+        "heading_line_1": "More than groceries,",
+        "heading_line_2": "at your door from 1 hour!",
+        "subheading": "Free delivery on your first order over $500.",
+        "image": "shopify://shop_images/FH.webp",
+        "background_color": "#2d5a3d",
+        "heading_color": "#ffffff",
+        "highlight_color": "#ffbf00",
+        "subheading_color": "#ffffff",
+        "stat_heading_color": "#ffffff",
+        "stat_text_color": "#ffffff",
+        "icon_color": "#ffffff",
+        "placeholder_bg_color": "#e0e0e0",
+        "placeholder_icon_color": "#999999",
+        "placeholder_min_height": 160,
+        "placeholder_icon_size": 48,
+        "heading_font_size": 36,
+        "heading_font_size_mobile": 24,
+        "subheading_font_size": 14,
+        "subheading_font_size_mobile": 13,
+        "stat_heading_font_size": 16,
+        "stat_text_font_size": 13,
+        "padding_top": 32,
+        "padding_bottom": 32,
+        "padding_horizontal": 16,
+        "border_radius": 8,
+        "icon_size": 48,
+        "icon_size_mobile": 36,
+        "item_gap": 24,
+        "item_gap_mobile": 16,
+        "stats_gap_top": 24,
+        "image_width": 28,
+        "content_image_gap": 32,
+        "image_border_radius": 8,
+        "mobile_image_order": "1",
+        "prevent_animation": false
+      }
+    },
+    "popular_companies_hyrqUB": {
+      "type": "popular-companies",
+      "blocks": {
+        "item_RREhzi": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/logo_45.webp",
+            "heading": "Handcrafted cookie, sweet.",
+            "button_label": "Shop now",
+            "button_link": "#"
+          }
+        },
+        "item_zPwVND": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/logo_43.webp",
+            "heading": "Good grains, great meals.",
+            "button_label": "Shop now",
+            "button_link": "#"
+          }
+        },
+        "item_wPd77p": {
+          "type": "item",
+          "settings": {
+            "heading": "Enjoyed everywhere.",
+            "button_label": "Shop now",
+            "button_link": "#"
+          }
+        },
+        "item_BdWLYQ": {
+          "type": "item",
+          "settings": {
+            "heading": "Real produce, responsibly grown.",
+            "button_label": "Shop now",
+            "button_link": "#"
+          }
+        },
+        "item_tkbpcr": {
+          "type": "item",
+          "settings": {
+            "heading": "Fresh dairy, simply better.",
+            "button_label": "Shop now",
+            "button_link": "#"
+          }
+        },
+        "item_jQBD43": {
+          "type": "item",
+          "settings": {
+            "heading": "From our farm to your table.",
+            "button_label": "Shop now",
+            "button_link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "item_RREhzi",
+        "item_zPwVND",
+        "item_wPd77p",
+        "item_BdWLYQ",
+        "item_tkbpcr",
+        "item_jQBD43"
+      ],
+      "name": "Popular Companies",
+      "settings": {
+        "heading": "Popular Companies",
+        "subheading": "Some of the new products arriving this weeks",
+        "display_type_desktop": "grid",
+        "display_type_mobile": "grid",
+        "items_per_row_desktop": 6,
+        "items_per_row_tablet": 3,
+        "items_per_row_mobile": 2,
+        "autoplay_every": 5,
+        "show_navigation_arrows": true,
+        "gap": 8,
+        "section_bg_color": "rgba(0,0,0,0)",
+        "section_text_color": "#111111",
+        "card_bg_color": "#f7f7f0",
+        "card_border_color": "rgba(0,0,0,0)",
+        "card_title_color": "#111111",
+        "image_bg_color": "#d4cec4",
+        "link_color": "#003912"
+      }
+    },
+    "delicious_recipes_UFkL3M": {
+      "type": "delicious-recipes",
+      "blocks": {
+        "recipe_7PHJxy": {
+          "type": "recipe",
+          "settings": {
+            "main_image": "shopify://shop_images/k_Photo_Recipes_2023-10-garlic-noodles_garlic-noodles-246.webp",
+            "title": "Garlic Noodles",
+            "prep_label": "Prep:",
+            "prep_time": "15 mins",
+            "hide_cook_time": false,
+            "cook_label": "Cook:",
+            "cook_time": "20 mins",
+            "total_label": "Total:",
+            "total_time": "35 mins",
+            "ingredient_image_1": "shopify://shop_images/78_7fe1598e-0c70-4e66-84b5-25189e2e7047.webp",
+            "ingredient_image_2": "shopify://shop_images/80_17658f5d-962b-49eb-8266-8df1ec857bbc.webp",
+            "ingredient_image_3": "shopify://shop_images/99_ee68a2fc-4f3f-4ccb-b3bf-11bc02f515b0.webp",
+            "ingredient_image_4": "shopify://shop_images/image_42.avif",
+            "nutrition_heading": "Nutrition Facts (per serving):",
+            "calories": "600 Calories",
+            "fat": "28g Fat",
+            "carbs": "70g Carbs",
+            "protein": "17g Protein",
+            "button_text": "View Recipe",
+            "button_url": "#"
+          }
+        },
+        "recipe_iH33yq": {
+          "type": "recipe",
+          "settings": {
+            "title": "Garlic Noodles",
+            "prep_label": "Prep:",
+            "prep_time": "15 mins",
+            "hide_cook_time": false,
+            "cook_label": "Cook:",
+            "cook_time": "20 mins",
+            "total_label": "Total:",
+            "total_time": "35 mins",
+            "nutrition_heading": "Nutrition Facts (per serving):",
+            "calories": "600 Calories",
+            "fat": "28g Fat",
+            "carbs": "70g Carbs",
+            "protein": "17g Protein",
+            "button_text": "View Recipe",
+            "button_url": "#"
+          }
+        },
+        "recipe_MtkFDK": {
+          "type": "recipe",
+          "settings": {
+            "title": "Garlic Noodles",
+            "prep_label": "Prep:",
+            "prep_time": "15 mins",
+            "hide_cook_time": false,
+            "cook_label": "Cook:",
+            "cook_time": "20 mins",
+            "total_label": "Total:",
+            "total_time": "35 mins",
+            "nutrition_heading": "Nutrition Facts (per serving):",
+            "calories": "600 Calories",
+            "fat": "28g Fat",
+            "carbs": "70g Carbs",
+            "protein": "17g Protein",
+            "button_text": "View Recipe",
+            "button_url": "#"
+          }
+        },
+        "recipe_q8PpD8": {
+          "type": "recipe",
+          "settings": {
+            "title": "Garlic Noodles",
+            "prep_label": "Prep:",
+            "prep_time": "15 mins",
+            "hide_cook_time": false,
+            "cook_label": "Cook:",
+            "cook_time": "20 mins",
+            "total_label": "Total:",
+            "total_time": "35 mins",
+            "nutrition_heading": "Nutrition Facts (per serving):",
+            "calories": "600 Calories",
+            "fat": "28g Fat",
+            "carbs": "70g Carbs",
+            "protein": "17g Protein",
+            "button_text": "View Recipe",
+            "button_url": "#"
+          }
+        },
+        "recipe_7wL9WJ": {
+          "type": "recipe",
+          "settings": {
+            "title": "Garlic Noodles",
+            "prep_label": "Prep:",
+            "prep_time": "15 mins",
+            "hide_cook_time": false,
+            "cook_label": "Cook:",
+            "cook_time": "20 mins",
+            "total_label": "Total:",
+            "total_time": "35 mins",
+            "nutrition_heading": "Nutrition Facts (per serving):",
+            "calories": "600 Calories",
+            "fat": "28g Fat",
+            "carbs": "70g Carbs",
+            "protein": "17g Protein",
+            "button_text": "View Recipe",
+            "button_url": "#"
+          }
+        },
+        "recipe_KgP6nY": {
+          "type": "recipe",
+          "disabled": true,
+          "settings": {
+            "title": "Garlic Noodles",
+            "prep_label": "Prep:",
+            "prep_time": "15 mins",
+            "hide_cook_time": false,
+            "cook_label": "Cook:",
+            "cook_time": "20 mins",
+            "total_label": "Total:",
+            "total_time": "35 mins",
+            "nutrition_heading": "Nutrition Facts (per serving):",
+            "calories": "600 Calories",
+            "fat": "28g Fat",
+            "carbs": "70g Carbs",
+            "protein": "17g Protein",
+            "button_text": "View Recipe",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "recipe_7PHJxy",
+        "recipe_iH33yq",
+        "recipe_MtkFDK",
+        "recipe_q8PpD8",
+        "recipe_7wL9WJ",
+        "recipe_KgP6nY"
+      ],
+      "name": "Delicious Recipes",
+      "settings": {
+        "heading": "Recipes, Events & More",
+        "more_info_text": "More Info",
+        "more_info_url": "#",
+        "display_type_desktop": "carousel",
+        "display_type_mobile": "carousel",
+        "items_per_row_desktop": 5,
+        "items_per_row_tablet": 3,
+        "items_per_row_mobile": 2,
+        "autoplay_speed": 5,
+        "show_arrows": true,
+        "gap": 16,
+        "padding_top_desktop": 28,
+        "padding_bottom_desktop": 28,
+        "padding_left_desktop": 0,
+        "padding_right_desktop": 0,
+        "padding_top_mobile": 16,
+        "padding_bottom_mobile": 0,
+        "padding_left_mobile": 0,
+        "padding_right_mobile": 0
+      }
+    }
+  },
+  "order": [
+    "slideshow_rHwdfJ",
+    "scrolling_promotion_RfFpEc",
+    "collection-list",
+    "featured-collection",
+    "image_with_text_CtVhjP",
+    "collection_group_eNhQrq",
+    "featured_product_CYMJjF",
+    "promotion_grid_yBA9qY",
+    "collection_list_rERhND",
+    "promotional_collections_KLWf8V",
+    "text_columns_with_icons_APc8rA",
+    "multi_column_dTzqjc",
+    "collection_list_group_MzeHfF",
+    "image_with_text_zXaDA7",
+    "highlighted_product_set_8tLNCE",
+    "stats_counter_bnrzxn",
+    "popular_companies_hyrqUB",
+    "delicious_recipes_UFkL3M"
+  ]
+}

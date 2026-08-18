@@ -1,0 +1,116 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-article",
+      "blocks": {
+        "table_of_contents_DCP9aV": {
+          "type": "table_of_contents",
+          "settings": {
+            "show_in_tab": false,
+            "heading": "Table of Contents",
+            "title_size": "small",
+            "list_style": "number"
+          }
+        },
+        "highlight_text_cnKzEn": {
+          "type": "highlight_text",
+          "settings": {
+            "title": "Side bar title",
+            "title_size": "small",
+            "text": "<p>Add further details to enrich your blog post page</p>",
+            "text_size": "medium"
+          }
+        },
+        "promotion_banner_LwB7Yp": {
+          "type": "promotion_banner",
+          "settings": {
+            "image_height": 300,
+            "overlay_opacity": 10,
+            "subheading": "",
+            "heading": "Promotion banner",
+            "title_size": "small",
+            "text": "<p>Describe a promotion, make announcements about the promotion available in your store.</p>",
+            "text_size": "medium",
+            "button_label": "",
+            "button_link": "",
+            "button_new_tab": false,
+            "button_style": "btn btn--primary",
+            "content_alignment": "left",
+            "content_position": "bottom",
+            "color_scheme": "1"
+          }
+        },
+        "promotional_product_wGdkjm": {
+          "type": "promotional_product",
+          "settings": {
+            "heading": "Shop the products in this post",
+            "title_size": "small",
+            "product": "",
+            "show_product_rating": false
+          }
+        },
+        "social_sharing_grqTC7": {
+          "type": "social_sharing",
+          "settings": {
+            "heading": "Share :",
+            "title_size": "small",
+            "show_facebook": true,
+            "show_twitter": true,
+            "show_pinterest": true
+          }
+        },
+        "blog_tags_D9nxgd": {
+          "type": "blog_tags",
+          "settings": {
+            "heading": "",
+            "title_size": "small"
+          }
+        }
+      },
+      "block_order": [
+        "table_of_contents_DCP9aV",
+        "highlight_text_cnKzEn",
+        "promotion_banner_LwB7Yp",
+        "promotional_product_wGdkjm",
+        "social_sharing_grqTC7",
+        "blog_tags_D9nxgd"
+      ],
+      "settings": {
+        "sidebar_position": "left",
+        "enable_sticky_sidebar": true,
+        "show_breadcrumbs": true,
+        "heading_align": "text-center",
+        "heading_size": "h1",
+        "show_author": false,
+        "show_comment_count": false,
+        "show_reading_time": false,
+        "show_date": true,
+        "featured_image_width": "page",
+        "show_tags": true,
+        "show_share_buttons": false,
+        "show_pagination": false,
+        "show_read_indicator": true
+      }
+    },
+    "article-comments": {
+      "type": "article-comments",
+      "disabled": true,
+      "settings": {
+        "comments_per_page": 16
+      }
+    }
+  },
+  "order": [
+    "main",
+    "article-comments"
+  ]
+}

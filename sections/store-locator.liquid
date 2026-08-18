@@ -1,0 +1,351 @@
+{%- if section.blocks.size > 0 -%}
+  {{ 'store-locator.css' | asset_url | stylesheet_tag }}
+  {{ 'modal.css' | asset_url | stylesheet_tag }}
+  <script src="{{ 'store-locator.js' | asset_url }}" defer="defer"></script>
+
+  {%- liquid
+    assign bg_color     = section.settings.bg_color
+    assign text_color   = section.settings.text_color
+    assign border_color = section.settings.border_color
+    assign accent_color = section.settings.accent_color
+    assign auto_first   = section.settings.auto_select_first
+    assign first_block  = section.blocks | first
+  -%}
+
+  {%- style -%}
+    #{{ section.id }} {
+      --sl-bg:     {{ bg_color }};
+      --sl-text:   {{ text_color }};
+      --sl-border: {{ border_color }};
+      --sl-accent: {{ accent_color }};
+    }
+    #{{ section.id }}-trigger {
+      --sl-accent: {{ accent_color }};
+    }
+  {%- endstyle -%}
+
+  {%- comment -%} Trigger button — JS moves this into .header__icons at runtime {%- endcomment -%}
+  <button type="button"
+          class="store-locator__trigger no-js-hidden"
+          id="{{ section.id }}-trigger"
+          data-open="{{ section.id }}"
+          aria-haspopup="dialog"
+          aria-controls="{{ section.id }}">
+    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none">
+      <path d="M22 9.99072C22 16.9906 12.5 22.9907 12.5 22.9907C12.5 22.9907 3 16.9906 3 9.99072C3 7.60377 4.0009 5.31459 5.78248 3.62676C7.56408 1.93894 9.98045 0.990723 12.5 0.990723C15.0195 0.990723 17.4359 1.93894 19.2175 3.62676C20.9991 5.31459 22 7.60377 22 9.99072Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+      <path d="M12.9319 12.7764C14.6013 12.7764 15.9546 11.5451 15.9546 10.0264C15.9546 8.50759 14.6013 7.27637 12.9319 7.27637C11.2625 7.27637 9.90918 8.50759 9.90918 10.0264C9.90918 11.5451 11.2625 12.7764 12.9319 12.7764Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </svg>
+    <span class="store-locator__trigger-label"></span>
+    {% comment %} <svg class="store-locator__trigger-chevron" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="6 9 12 15 18 9"></polyline>
+    </svg> {% endcomment %}
+  </button>
+
+  {%- comment -%} Modal {%- endcomment -%}
+  <store-locator
+    class="store-locator-section modal invisible fixed top-0 left-0 w-full h-full flex justify-center items-center"
+    id="{{ section.id }}"
+    data-auto-select-first="{{ auto_first }}"
+    {%- if section.settings.google_maps_api_key != blank %} data-maps-key="{{ section.settings.google_maps_api_key | escape }}"{% endif %}>
+
+    <div class="store-locator__window modal__window has-motion relative flex flex-col"
+         role="dialog"
+         aria-labelledby="{{ section.id }}-title"
+         aria-modal="true"
+         tabindex="-1">
+
+      {%- comment -%} Header {%- endcomment -%}
+      <div class="store-locator__head flex items-center justify-between">
+        <h2 class="store-locator__title h4" id="{{ section.id }}-title">
+          {{- section.settings.modal_title | default: 'Choose your Location' -}}
+        </h2>
+        <button type="button" class="store-locator__close modal__close-btn js-close-modal">
+          {% render 'icon-close' %}
+          <span class="visually-hidden">{{ 'accessibility.close' | t }}</span>
+        </button>
+      </div>
+
+      {%- comment -%} Two-column body {%- endcomment -%}
+      <div class="store-locator__body flex flex-auto overflow-hidden">
+
+        {%- comment -%} Store list panel {%- endcomment -%}
+        <div class="store-locator__list-panel{% if section.settings.content_position == 'right' %} store-locator__list-panel--right{% endif %} flex flex-col">
+
+          <div class="store-locator__list flex-auto overflow-y-auto">
+            {%- for block in section.blocks -%}
+              {%- liquid
+                assign is_first = forloop.first
+                assign directions_url = 'https://www.google.com/maps/dir/?api=1&destination=' | append: block.settings.location_address | url_encode
+              -%}
+              <div class="store-locator__item{% if is_first and auto_first %} store-locator__item--active{% endif %}"
+                   data-block-id="{{ block.id }}"
+                   data-address="{{ block.settings.location_address | escape }}"
+                   {{ block.shopify_attributes }}>
+
+                <div class="store-locator__item-header flex items-center">
+                  <label class="store-locator__check-label" for="store-{{ block.id }}">
+                    <input type="checkbox"
+                           class="store-locator__checkbox"
+                           id="store-{{ block.id }}"
+                           name="selected-store"
+                           value="{{ block.id }}"
+                           {% if is_first and auto_first %}checked{% endif %}>
+                  </label>
+                  <button type="button"
+                          class="store-locator__item-toggle flex items-center justify-between"
+                          aria-expanded="{% if is_first and auto_first %}true{% else %}false{% endif %}"
+                          aria-controls="store-details-{{ block.id }}">
+                    <span class="store-locator__item-name">{{- block.settings.location_name | default: 'Store branch' -}}</span>
+                    <span class="store-locator__chevron" aria-hidden="true">{% render 'icon-chevron-down' %}</span>
+                  </button>
+                </div>
+
+                <div class="store-locator__item-details"
+                     id="store-details-{{ block.id }}"
+                     {% unless is_first and auto_first %}hidden{% endunless %}>
+
+                  {%- if block.settings.pickup_fee != blank -%}
+                    <div class="store-locator__fee flex items-center gap-2">
+                      <span class="store-locator__fee-dot" aria-hidden="true"></span>
+                      <span>{{- block.settings.pickup_fee -}}</span>
+                    </div>
+                  {%- endif -%}
+
+                  {%- if block.settings.ready_time != blank -%}
+                    <p class="store-locator__ready-time">{{- block.settings.ready_time -}}</p>
+                  {%- endif -%}
+
+                  {%- if block.settings.location_address != blank -%}
+                    <p class="store-locator__address">{{- block.settings.location_address -}}</p>
+                  {%- endif -%}
+
+                  {%- if block.settings.location_details != blank -%}
+                    <div class="store-locator__details rte">{{ block.settings.location_details }}</div>
+                  {%- endif -%}
+
+                  {%- if block.settings.nav_button_label != blank -%}
+                    <a href="{{ directions_url }}"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="store-locator__directions-btn btn {{ block.settings.nav_button_style | default: 'btn--primary' }}">
+                      {{- block.settings.nav_button_label -}}
+                    </a>
+                  {%- endif -%}
+
+                </div>
+              </div>
+            {%- endfor -%}
+          </div>
+
+          <div class="store-locator__footer">
+            <button type="button" class="store-locator__select-btn btn btn--primary w-full js-select-store">
+              {{- section.settings.pickup_button_label | default: 'Select store' -}}
+            </button>
+          </div>
+        </div>
+
+        {%- comment -%} Map panel {%- endcomment -%}
+        <div class="store-locator__map-panel{% if section.settings.content_position == 'right' %} order-first{% endif %}">
+          {%- if section.settings.google_maps_api_key != blank -%}
+            {%- assign default_q = first_block.settings.location_address | url_encode -%}
+            <iframe
+              class="store-locator__map-frame"
+              src="https://www.google.com/maps/embed/v1/place?key={{ section.settings.google_maps_api_key | escape }}&q={{ default_q }}"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Store location map">
+            </iframe>
+          {%- else -%}
+            <div class="store-locator__map-placeholder flex flex-col items-center justify-center">
+              <svg version="1.1" class="w-20 h-20 md:h-auto md:w-auto" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="175px" height="130px" viewBox="0 0 175 130" enable-background="new 0 0 175 130" xml:space="preserve">  <image id="image0" width="175" height="130" x="0" y="0" href="data:image/png;base64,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"></image>
+			</svg>
+              <p>Add a Google Maps API key in section settings to display the map.</p>
+            </div>
+          {%- endif -%}
+        </div>
+
+      </div>
+    </div>
+  </store-locator>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Store locator",
+  "class": "cc-store-locator",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "text",
+      "id": "modal_title",
+      "label": "Modal title",
+      "default": "Choose your Location"
+    },
+    {
+      "type": "text",
+      "id": "trigger_label",
+      "label": "Trigger button label",
+      "default": "Store locator"
+    },
+    {
+      "type": "select",
+      "id": "content_position",
+      "label": "Content position",
+      "options": [
+        { "value": "left",  "label": "Left" },
+        { "value": "right", "label": "Right" }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "text",
+      "id": "pickup_button_label",
+      "label": "Pickup button label",
+      "default": "Select store"
+    },
+    {
+      "type": "checkbox",
+      "id": "auto_select_first",
+      "label": "Automatically select the first store",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "Google Maps"
+    },
+    {
+      "type": "text",
+      "id": "google_maps_api_key",
+      "label": "Google Maps API key",
+      "info": "Required to display the map. [Get an API key](https://developers.google.com/maps/documentation/embed/get-api-key)"
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text",
+      "default": "#333333"
+    },
+    {
+      "type": "color",
+      "id": "border_color",
+      "label": "Border",
+      "default": "#e0e0e0"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent",
+      "default": "#333333"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "store_location",
+      "name": "Store location",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "store_image",
+          "label": "Store image"
+        },
+        {
+          "type": "select",
+          "id": "image_ratio",
+          "label": "Image ratio",
+          "info": "Applies specifically to images displayed within tabs.",
+          "options": [
+            { "value": "square",    "label": "Square (1:1)" },
+            { "value": "portrait",  "label": "Portrait (2:3)" },
+            { "value": "landscape", "label": "Landscape (3:2)" }
+          ],
+          "default": "square"
+        },
+        {
+          "type": "text",
+          "id": "location_name",
+          "label": "Location name",
+          "info": "The store name needs to match the name of your store defined in your location settings.",
+          "default": "Store branch"
+        },
+        {
+          "type": "text",
+          "id": "location_address",
+          "label": "Location address",
+          "info": "Google Map will find the exact location.",
+          "default": "123 Main St, City, State 12345"
+        },
+        {
+          "type": "text",
+          "id": "pickup_fee",
+          "label": "Pickup fee",
+          "default": "Free"
+        },
+        {
+          "type": "text",
+          "id": "ready_time",
+          "label": "Ready time",
+          "default": "Usually ready for pickup in 24 hours"
+        },
+        {
+          "type": "richtext",
+          "id": "location_details",
+          "label": "Location details",
+          "default": "<p>(+1) 555 000 000</p><p>Store hours<br>Mon - Fri, 9:00am - 6:00pm</p>"
+        },
+        {
+          "type": "header",
+          "content": "Button"
+        },
+        {
+          "type": "text",
+          "id": "nav_button_label",
+          "label": "Navigation button label",
+          "default": "Get directions"
+        },
+        {
+          "type": "select",
+          "id": "nav_button_style",
+          "label": "Button style",
+          "options": [
+            { "value": "btn--primary",   "label": "Primary" },
+            { "value": "btn--secondary", "label": "Secondary" },
+            { "value": "link",           "label": "Link" }
+          ],
+          "default": "btn--primary"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Store locator",
+      "category": "Store",
+      "blocks": [
+        { "type": "store_location" },
+        { "type": "store_location" },
+        { "type": "store_location" }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

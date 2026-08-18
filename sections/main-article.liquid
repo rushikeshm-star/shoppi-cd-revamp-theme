@@ -1,0 +1,832 @@
+{{ 'blog.css' | asset_url | stylesheet_tag }}
+{{ 'article.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign has_sidebar_blocks = false
+  if section.blocks.size > 0
+    assign has_sidebar_blocks = true
+  endif
+
+  assign sidebar_position = section.settings.sidebar_position | default: 'left'
+  assign enable_sticky = section.settings.enable_sticky_sidebar
+-%}
+
+{%- if has_sidebar_blocks -%}
+  <script src="{{ 'article-sidebar.js' | asset_url }}" defer="defer"></script>
+{%- endif -%}
+
+<article class="article js-article">
+  <div class="container">
+    {%- if section.settings.show_breadcrumbs -%}
+      <nav class="article__breadcrumbs" aria-label="Breadcrumb">
+        <ol class="breadcrumb-list">
+          <li class="breadcrumb-item">
+            <a href="{{ routes.root_url }}">{{ 'general.breadcrumbs.home' | t | default: 'Home' }}</a>
+          </li>
+          <li class="breadcrumb-item">
+            <a href="{{ blog.url }}">{{ blog.title }}</a>
+          </li>
+          <li class="breadcrumb-item breadcrumb-item--current" aria-current="page">
+            {{ article.title }}
+          </li>
+        </ol>
+      </nav>
+    {%- endif -%}
+   
+    {%- if article.image and section.settings.featured_image_width != "none" -%}
+      <div class="article__image article__image--{{ section.settings.featured_image_width }} mb-5 pt-4 md:blog-mb-6 text-center last:mb-0 mx-auto{% if section.settings.featured_image_width == "page" %} md-down:-mx-gutter{% else %} reading-width article-width{% endif %}">
+        <div class="media relative text-center w-full">
+{%- if article.image -%}
+  <div class="article__image article__image--full">
+    <img
+      src="{{ article.image | image_url: width: 2000 }}"
+      alt="{{ article.image.alt | escape }}"
+      width="{{ article.image.width }}"
+      height="{{ article.image.height }}"
+      loading="eager"
+    >
+  </div>
+{%- endif -%}
+        </div>
+      </div>
+    {%- endif -%}
+
+    <div class="article__layout article__layout--sidebar-{{ sidebar_position }} mt-12">
+      {%- if has_sidebar_blocks -%}
+        <aside class="article-sidebar{% if enable_sticky %} article-sidebar--sticky{% endif %}" aria-label="{{ 'blogs.article.sidebar' | t }}">
+          <div class="article-sidebar__inner">
+            {%- for block in section.blocks -%}
+              {%- liquid
+                case block.settings.title_size
+                  when 'small'
+                    assign block_title_class = 'h6'
+                  when 'large'
+                    assign block_title_class = 'h4'
+                  else
+                    assign block_title_class = 'h5'
+                endcase
+
+                case block.settings.text_size
+                  when 'small'
+                    assign block_text_class = 'text-sm'
+                  when 'large'
+                    assign block_text_class = 'text-lg'
+                  else
+                    assign block_text_class = ''
+                endcase
+              -%}
+
+              {%- case block.type -%}
+                {%- when 'table_of_contents' -%}
+                  <div class="article-sidebar__block article-sidebar__block--toc" {{ block.shopify_attributes }}>
+                    {%- if block.settings.heading != blank -%}
+                      <h2 class="article-sidebar__heading {{ block_title_class }}">{{ block.settings.heading | escape }}</h2>
+                    {%- endif -%}
+                    <article-toc
+                      data-content-selector=".article__content"
+                      data-list-style="{{ block.settings.list_style }}"
+                      {% if block.settings.show_in_tab %}data-show-in-tab="true"{% endif %}
+                    >
+                      <nav aria-label="{{ block.settings.heading | default: 'Table of Contents' | escape }}">
+                        <ol data-toc-list class="article-toc__list"></ol>
+                      </nav>
+                    </article-toc>
+                  </div>
+
+                {%- when 'highlight_text' -%}
+                  <div class="article-sidebar__block article-sidebar__block--highlight" {{ block.shopify_attributes }}>
+                    {%- if block.settings.title != blank -%}
+                      <h2 class="article-sidebar__heading {{ block_title_class }}">{{ block.settings.title | escape }}</h2>
+                    {%- endif -%}
+                    {%- if block.settings.text != blank -%}
+                      <div class="rte article-sidebar__text {{ block_text_class }}">{{ block.settings.text }}</div>
+                    {%- endif -%}
+                  </div>
+
+                {%- when 'promotion_banner' -%}
+                  {%- liquid
+                    assign promo_color_scheme = block.settings.color_scheme
+                    assign content_align = block.settings.content_alignment | default: 'left'
+                    assign content_position = block.settings.content_position | default: 'bottom'
+                    assign overlay_opacity = block.settings.overlay_opacity | divided_by: 100.0
+                  -%}
+                  {%- style -%}
+                    #shopify-section-{{ section.id }} .article-sidebar-promo-{{ block.id }} .article-sidebar-promo__media::after {
+                      opacity: {{ overlay_opacity }};
+                    }
+                  {%- endstyle -%}
+                  <div class="article-sidebar__block article-sidebar-promo article-sidebar-promo-{{ block.id }}{% if promo_color_scheme != 'none' %} color-scheme color-scheme--{{ promo_color_scheme }}{% endif %}" {{ block.shopify_attributes }}>
+                    <div class="article-sidebar-promo__media relative" style="min-height: {{ block.settings.image_height }}px;">
+                      {%- if block.settings.image != blank -%}
+                        {% render 'image',
+                          image: block.settings.image,
+                          widths: '300, 400, 600',
+                          src_width: 600,
+                          class: 'img-fit w-full h-full',
+                          style: 'height: ' | append: block.settings.image_height | append: 'px; object-fit: cover;'
+                        %}
+                      {%- else -%}
+                        {{ 'lifestyle-2' | placeholder_svg_tag: 'media__placeholder img-fit w-full h-full' }}
+                      {%- endif -%}
+                      <div class="article-sidebar-promo__overlay article-sidebar-promo__overlay--{{ content_position }}">
+                        <div class="article-sidebar-promo__content article-sidebar-promo__content--{{ content_align }}">
+                          {%- if block.settings.subheading != blank -%}
+                            <p class="article-sidebar-promo__subheading">{{ block.settings.subheading | escape }}</p>
+                          {%- endif -%}
+                          {%- if block.settings.heading != blank -%}
+                            <h3 class="article-sidebar-promo__heading {{ block_title_class }}">{{ block.settings.heading | escape }}</h3>
+                          {%- endif -%}
+                          {%- if block.settings.text != blank -%}
+                            <div class="article-sidebar-promo__text rte {{ block_text_class }}">{{ block.settings.text }}</div>
+                          {%- endif -%}
+                          {%- if block.settings.button_label != blank -%}
+                            <a class="{{ block.settings.button_style }}" {% if block.settings.button_link != blank %}href="{{ block.settings.button_link }}"{% else %}role="link" aria-disabled="true"{% endif %}{% if block.settings.button_new_tab %} target="_blank" rel="noopener noreferrer"{% endif %}>
+                              {{- block.settings.button_label | escape -}}
+                            </a>
+                          {%- endif -%}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                {%- when 'promotional_product' -%}
+                  {%- assign promo_product = block.settings.product -%}
+                  <div class="article-sidebar__block article-sidebar__block--product" {{ block.shopify_attributes }}>
+                    {%- if block.settings.heading != blank -%}
+                      <h2 class="article-sidebar__heading {{ block_title_class }}">{{ block.settings.heading | escape }}</h2>
+                    {%- endif -%}
+                    {%- if promo_product != blank -%}
+                      <div class="article-sidebar-product__card">
+                        {%- if block.settings.show_product_rating and promo_product.metafields.reviews.rating.value != blank -%}
+                          <div class="mb-2">
+                            {% render 'rating',
+                              rating_value: promo_product.metafields.reviews.rating.value,
+                              rating_count: promo_product.metafields.reviews.rating_count
+                            %}
+                          </div>
+                        {%- endif -%}
+                        {% render 'product-card-mini', product: promo_product, disable_quickbuy: false %}
+                      </div>
+                    {%- endif -%}
+                  </div>
+
+                {%- when 'social_sharing' -%}
+                  <div class="article-sidebar__block article-sidebar__block--social article-sidebar__social" {{ block.shopify_attributes }}>
+                    {%- if block.settings.heading != blank -%}
+                      <div class="article-sidebar__heading {{ block_title_class }}">{{ block.settings.heading | escape }}</div>
+                    {%- endif -%}
+                    {% render 'social-share',
+                      share_title: article.title,
+                      share_url: article.url,
+                      share_image: article.image,
+                      share_twitter: block.settings.show_twitter,
+                      share_facebook: block.settings.show_facebook,
+                      share_pinterest: block.settings.show_pinterest
+                    %}
+                  </div>
+
+                {%- when 'blog_tags' -%}
+                  {%- if article.tags.size > 0 -%}
+                    <div class="article-sidebar__block article-sidebar__block--tags" {{ block.shopify_attributes }}>
+                      {%- if block.settings.heading != blank -%}
+                        <h2 class="article-sidebar__heading {{ block_title_class }}">{{ block.settings.heading | escape }}</h2>
+                      {%- endif -%}
+                      <div class="article-sidebar__tags">
+                        {%- for tag in article.tags -%}
+                          <a href="{{ tag | link_to_tag: tag | split: 'href="' | last | split: '"' | first }}"
+                             class="article-sidebar__tag">
+                            {{ tag }}
+                          </a>
+                        {%- endfor -%}
+                      </div>
+                    </div>
+                  {%- endif -%}
+              {%- endcase -%}
+            {%- endfor -%}
+          </div>
+        </aside>
+      {%- endif -%}
+
+      <div class="article__main">
+
+
+
+    <div class="article__title rte mb-6 last:mb-0 reading-width mx-auto {{ section.settings.heading_align }}">
+      <h1 class="mb-0 {{ section.settings.heading_size }}">{{ article.title | escape }}</h1>
+    </div>
+{%- if section.settings.show_date -%}
+  <div class="article__date mb-6 reading-width mx-auto {{ section.settings.heading_align }}">
+    <time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">
+      {{ article.published_at | date: "%B %d, %Y" }}
+    </time>
+  </div>
+{%- endif -%}
+    {%- if section.settings.show_author or section.settings.show_comment_count or section.settings.show_reading_time -%}
+      <p class="text-theme-light article__meta reading-width mx-auto pb-8 mb-0 {{ section.settings.heading_align }}">
+        {%- if section.settings.show_author -%}
+          {{ 'blogs.article.author' | t: author: article.author }}{%- if section.settings.show_reading_time or section.settings.show_comment_count and article.comments_enabled? -%}&nbsp;&nbsp;&bullet;&nbsp;&nbsp;{%- endif -%}
+        {%- endif -%}
+        {%- if section.settings.show_comment_count and article.comments_enabled? -%}
+          {{ 'blogs.article.comments' | t: count: article.comments_count }}{%- if section.settings.show_reading_time -%}&nbsp;&nbsp;&bullet;&nbsp;&nbsp;{%- endif -%}
+        {%- endif -%}
+        {%- if section.settings.show_reading_time -%}
+          {% assign read_time = article.content | strip_html | split: ' ' | size | times: 1.0 | divided_by: 240 | ceil %}
+          {{ 'blogs.article.reading_time' | t | replace: '[x]', read_time }}
+        {%- endif -%}
+      </p>
+    {%- endif -%}
+
+        <div class="article__content reading-width rte article-content mb-16 mx-auto">
+          {{ article.content }}
+        </div>
+
+
+        <div class="reading-width justify-between article-width flex flex-col md:pb-4 md:flex-row gap-8 mt-12">
+          {%- if section.settings.show_tags -%}
+            {%- capture tag_markup -%}
+              <div class="blog-meta-half">
+                <p class="font-bold">{{ 'blogs.tags.label' | t }}:</p>
+
+                <div class="flex flex-wrap gap-2">
+                  {%- for tag in article.tags -%}
+                    <a href="{{ tag | link_to_tag: tag | split: 'href="' | last | split: '"' | first }}"
+                       class="text-current text-theme-light article__tag pt-1 pb-1 pl-3 pr-3 text-sm">
+                      {{ tag }}
+                    </a>
+                  {%- endfor -%}
+                </div>
+              </div>
+            {%- endcapture -%}
+            {% if tag_markup contains '</a>' %}{{ tag_markup }}{% endif %}
+          {%- endif -%}
+
+          {%- if section.settings.show_share_buttons -%}
+            <div class="blog-meta-half social-share">
+              <p class="font-bold">{{ 'general.social.share_heading' | t }}:</p>
+              {% render 'social-share', share_title: article.title, share_url: article.url, share_image: article.image %}
+            </div>
+          {%- endif -%}
+        </div>
+
+        {%- if section.settings.show_pagination -%}
+          <div class="article__pagination flex justify-between font-bold border-top reading-width article-width mx-auto mt-12 lg:blog-mt-16">
+            <a class="pt-4 pb-4 shrink-0 js-pagination-link has-ltr-icon"{% if blog.previous_article %} href="{{ blog.previous_article }}" title="{{ blog.previous_article.title | escape }}"{% else %} role="link" aria-disabled="true"{% endif %}>
+              {% render 'icon-chevron-left' %}<span>{{ 'blogs.article.previous_post' | t }}</span>
+            </a>
+            <a class="pt-4 pb-4 shrink-0 js-pagination-link has-ltr-icon"{% if blog.next_article %} href="{{ blog.next_article }}" title="{{ blog.next_article.title | escape }}"{% else %} role="link" aria-disabled="true"{% endif %}>
+              <span>{{ 'blogs.article.next_post' | t }}</span>{% render 'icon-chevron-right' %}
+            </a>
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+<div class="article__back-link-wrapper">
+  <a href="{{ blog.url }}" class="article__back-link reading-width mx-auto">
+    {% render 'icon-chevron-left' %}
+    <span>Back to Blog</span>
+  </a>
+</div>
+    {%- if section.settings.show_read_indicator -%}
+      {{ 'article-read-indicator.css' | asset_url | stylesheet_tag }}
+      <script src="{{ 'article-read-indicator.js' | asset_url }}" defer="defer"></script>
+
+      <article-read-indicator class="article__read-indicator flex justify-between font-bold border-top pagination__bar fixed bottom-0 left-0 right-0-dock pl-4 pr-4">
+      </article-read-indicator>
+    {%- endif -%}
+  </div>
+</article>
+
+<script>
+  document.querySelectorAll('.article__content table').forEach((table) => {
+    const wrapper = document.createElement('div');
+    wrapper.className = 'scrollable-table';
+    table.parentNode.insertBefore(wrapper, table);
+    wrapper.appendChild(table);
+  });
+</script>
+
+{% render 'structured-data-article', article: article %}
+
+{% schema %}
+{
+  "name": "Article",
+  "class": "cc-main-article section section--template",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Sidebar"
+    },
+    {
+      "type": "paragraph",
+      "content": "Add blocks for a table of contents, promotional banners, highlight messages, featured products, and blog tags. The sidebar is visible on desktop only."
+    },
+    {
+      "type": "select",
+      "id": "sidebar_position",
+      "label": "Sidebar position",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_sticky_sidebar",
+      "label": "Enable sticky sidebar",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Article header"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_breadcrumbs",
+      "label": "Show breadcrumbs",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "heading_align",
+      "label": "Heading alignment",
+      "options": [
+        {
+          "value": "text-start",
+          "label": "Left"
+        },
+        {
+          "value": "text-center",
+          "label": "Center"
+        },
+        {
+          "value": "text-end",
+          "label": "Right"
+        }
+      ],
+      "default": "text-center"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "options": [
+        {
+          "value": "h6",
+          "label": "Extra extra small"
+        },
+        {
+          "value": "h5",
+          "label": "Extra small"
+        },
+        {
+          "value": "h4",
+          "label": "Small"
+        },
+        {
+          "value": "h3",
+          "label": "Medium"
+        },
+        {
+          "value": "h2",
+          "label": "Large"
+        },
+        {
+          "value": "h1",
+          "label": "Extra large"
+        },
+        {
+          "value": "h0",
+          "label": "Extra extra large"
+        }
+      ],
+      "default": "h1"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_author",
+      "label": "Show author",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_comment_count",
+      "label": "Show comment count",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_reading_time",
+      "label": "Show reading estimate",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_date",
+      "label": "Show published date",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "featured_image_width",
+      "label": "Featured image",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "content",
+          "label": "Content width"
+        },
+        {
+          "value": "wider",
+          "label": "Content width - wider"
+        },
+        {
+          "value": "page",
+          "label": "Page width"
+        }
+      ],
+      "default": "page",
+      "info": "We recommend using a landscape shaped image for your featured image. [Learn more](https://cleancanvas.co.uk/support/various/templates/articles)"
+    },
+    {
+      "type": "header",
+      "content": "Article footer"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_tags",
+      "label": "Show tags",
+      "default": false,
+      "info": "Shown below the article content. Use the Blog tags sidebar block for desktop."
+    },
+    {
+      "type": "checkbox",
+      "id": "show_share_buttons",
+      "label": "Show social share links",
+      "default": false,
+      "info": "Shown below the article content. Use the Social sharing sidebar block for desktop."
+    },
+    {
+      "type": "checkbox",
+      "id": "show_pagination",
+      "label": "Show next/previous links",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_read_indicator",
+      "label": "Show reading progress bar",
+      "default": false
+    }
+  ],
+  "blocks": [
+    {
+      "type": "table_of_contents",
+      "name": "Table of Contents",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "show_in_tab",
+          "label": "Show in tab",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Table of Contents"
+        },
+        {
+          "type": "select",
+          "id": "title_size",
+          "label": "Title size",
+          "options": [
+            { "value": "small", "label": "Small" },
+            { "value": "medium", "label": "Medium" },
+            { "value": "large", "label": "Large" }
+          ],
+          "default": "small"
+        },
+        {
+          "type": "select",
+          "id": "list_style",
+          "label": "List style",
+          "options": [
+            { "value": "number", "label": "Number" },
+            { "value": "bullet", "label": "Bullet point" }
+          ],
+          "default": "number"
+        }
+      ]
+    },
+    {
+      "type": "highlight_text",
+      "name": "Highlight text",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Side bar title"
+        },
+        {
+          "type": "select",
+          "id": "title_size",
+          "label": "Title size",
+          "options": [
+            { "value": "small", "label": "Small" },
+            { "value": "medium", "label": "Medium" },
+            { "value": "large", "label": "Large" }
+          ],
+          "default": "small"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Add further details to enrich your blog post page</p>"
+        },
+        {
+          "type": "select",
+          "id": "text_size",
+          "label": "Text size",
+          "options": [
+            { "value": "small", "label": "Small" },
+            { "value": "medium", "label": "Medium" },
+            { "value": "large", "label": "Large" }
+          ],
+          "default": "medium"
+        }
+      ]
+    },
+    {
+      "type": "promotion_banner",
+      "name": "Promotion banner",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "range",
+          "id": "image_height",
+          "min": 150,
+          "max": 500,
+          "step": 10,
+          "unit": "px",
+          "label": "Image height",
+          "default": 300
+        },
+        {
+          "type": "range",
+          "id": "overlay_opacity",
+          "min": 0,
+          "max": 80,
+          "step": 5,
+          "unit": "%",
+          "label": "Overlay opacity",
+          "info": "Only applies to image.",
+          "default": 10
+        },
+        {
+          "type": "text",
+          "id": "subheading",
+          "label": "Subheading"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Promotion banner"
+        },
+        {
+          "type": "select",
+          "id": "title_size",
+          "label": "Title size",
+          "options": [
+            { "value": "small", "label": "Small" },
+            { "value": "medium", "label": "Medium" },
+            { "value": "large", "label": "Large" }
+          ],
+          "default": "small"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Describe a promotion, make announcements about the promotion available in your store.</p>"
+        },
+        {
+          "type": "select",
+          "id": "text_size",
+          "label": "Text size",
+          "options": [
+            { "value": "small", "label": "Small" },
+            { "value": "medium", "label": "Medium" },
+            { "value": "large", "label": "Large" }
+          ],
+          "default": "medium"
+        },
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "Button label"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button link"
+        },
+        {
+          "type": "checkbox",
+          "id": "button_new_tab",
+          "label": "Open this link in a new tab",
+          "default": false
+        },
+        {
+          "type": "select",
+          "id": "button_style",
+          "label": "Button style",
+          "options": [
+            { "value": "btn btn--primary", "label": "Primary" },
+            { "value": "btn btn--secondary", "label": "Secondary" }
+          ],
+          "default": "btn btn--primary"
+        },
+        {
+          "type": "select",
+          "id": "content_alignment",
+          "label": "Content alignment",
+          "options": [
+            { "value": "left", "label": "Left" },
+            { "value": "center", "label": "Center" },
+            { "value": "right", "label": "Right" }
+          ],
+          "default": "left"
+        },
+        {
+          "type": "select",
+          "id": "content_position",
+          "label": "Content position",
+          "options": [
+            { "value": "top", "label": "Top" },
+            { "value": "center", "label": "Center" },
+            { "value": "bottom", "label": "Bottom" }
+          ],
+          "default": "bottom"
+        },
+        {
+          "type": "select",
+          "id": "color_scheme",
+          "label": "Color scheme",
+          "options": [
+            { "value": "none", "label": "Default" },
+            { "value": "1", "label": "Scheme 1" },
+            { "value": "2", "label": "Scheme 2" },
+            { "value": "3", "label": "Scheme 3" }
+          ],
+          "default": "1"
+        }
+      ]
+    },
+    {
+      "type": "promotional_product",
+      "name": "Promotional product",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Shop the products in this post"
+        },
+        {
+          "type": "select",
+          "id": "title_size",
+          "label": "Title size",
+          "options": [
+            { "value": "small", "label": "Small" },
+            { "value": "medium", "label": "Medium" },
+            { "value": "large", "label": "Large" }
+          ],
+          "default": "small"
+        },
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Promotional product"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_product_rating",
+          "label": "Show product rating",
+          "info": "To display a rating, add a product rating app.",
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "social_sharing",
+      "name": "Social sharing",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Share"
+        },
+        {
+          "type": "select",
+          "id": "title_size",
+          "label": "Title size",
+          "options": [
+            { "value": "small", "label": "Small" },
+            { "value": "medium", "label": "Medium" },
+            { "value": "large", "label": "Large" }
+          ],
+          "default": "small"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_facebook",
+          "label": "Show Facebook",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "show_twitter",
+          "label": "Show X (Twitter)",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "show_pinterest",
+          "label": "Show Pinterest",
+          "default": true
+        }
+      ]
+    },
+    {
+      "type": "blog_tags",
+      "name": "Blog tags",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Tags"
+        },
+        {
+          "type": "select",
+          "id": "title_size",
+          "label": "Title size",
+          "options": [
+            { "value": "small", "label": "Small" },
+            { "value": "medium", "label": "Medium" },
+            { "value": "large", "label": "Large" }
+          ],
+          "default": "small"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Article with sidebar",
+      "blocks": [
+        {
+          "type": "table_of_contents"
+        },
+        {
+          "type": "highlight_text"
+        },
+        {
+          "type": "promotion_banner"
+        },
+        {
+          "type": "promotional_product"
+        },
+        {
+          "type": "social_sharing"
+        },
+        {
+          "type": "blog_tags"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

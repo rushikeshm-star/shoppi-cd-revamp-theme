@@ -1,0 +1,203 @@
+/* ============================================================
+   Collection group
+   ============================================================ */
+
+/* ── GRID ───────────────────────────────────────────────── */
+
+.cg__grid {
+  align-items: start;
+}
+
+/* Carousel column widths are handled by Tailwind classes on the <ul>:
+   auto-cols-2 (mobile: 2 items) + sm:auto-cols-3 (640px+: exactly 3 items).
+   No CSS override needed here. */
+
+/* Static grid: 1 col mobile → 2 col tablet → exactly 3 col desktop */
+.cg__grid--static {
+  grid-template-columns: repeat(1, 1fr);
+}
+
+@media (min-width: 600px) {
+  .cg__grid--static {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .cg__grid--static {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ── CARD ───────────────────────────────────────────────── */
+
+.cg__card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  height: 100%;
+}
+ul.cg__grid.cg__grid--static.grid.gap-x-theme.gap-y-6 {
+    column-gap: 16px;
+}
+
+/* Main portion: image left + text right */
+.cg__card-main {
+  display: flex;
+  flex-wrap:wrap;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  /* background-color is set per-section via inline <style> (card_bg_color setting) */
+  background-color: #ffffff;
+  border-radius: 12px;
+}
+
+.cg__card-image {
+flex-shrink: 0;
+    width: 100%;
+    height: 145px;
+    max-width: 195px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #0000000d;
+    cursor:pointer;
+}
+
+.cg__card-image img,
+.cg__card-image .media__placeholder {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: all .3s ease-in-out;
+}
+.cg__card-image img:hover{
+  transition: all .3s ease-in-out;
+transform:scale(1.1);
+}
+.cg__card-content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin:0 auto;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Subheading: small label above heading (color overridable via setting) */
+.cg__subheading {
+  margin: 0;
+  font-size: 0.8em;
+  line-height: 1.3;
+}
+
+/* Large heading */
+.cg__heading {
+  font-size:32px;
+  word-break: break-word;
+  line-height: 1.15;
+  margin-bottom: 2px;
+}
+
+/* "More info" link */
+.cg__link {
+  font-family:"Urbanist", sans-serif;
+  display: inline-block;
+  font-size: 0.9em;
+  font-weight:600;
+  margin-top: 2px;
+}
+
+/* ── SUB-ITEMS ──────────────────────────────────────────── */
+
+.cg__card-subs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+/* Each sub-item: label on LEFT, image on RIGHT */
+.cg__sub-item {
+  display: flex;
+  flex-wrap:wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  text-decoration: none;
+  color: inherit;
+  /* background-color is set per-section via inline <style> (sub_bg_color setting) */
+  background-color: #e8e6e0;
+  border-radius: 10px;
+  transition: opacity 0.2s ease;
+  min-height: 84px;
+}
+
+.cg__sub-item:hover {
+  opacity: 0.75;
+}
+
+/* Label on the left */
+.cg__sub-label {
+  flex: 1;
+  font-size: 0.8125em;
+  font-weight: 600;
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+/* Image thumbnail(s) on the right */
+.cg__sub-images {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.cg__sub-image {
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  border-radius: 6px;
+  overflow: hidden;
+  /* background: rgba(0, 0, 0, 0.06); */
+}
+
+/* Shrink both thumbnails slightly when a second image is present, so the pair
+   takes roughly the same footprint as a single image */
+.cg__sub-images--double .cg__sub-image {
+  width: 60px;
+  height: 60px;
+}
+
+.cg__sub-image img,
+.cg__sub-image .media__placeholder {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 480px) {
+  .cg__sub-item {
+    padding: 8px 10px;
+    gap: 6px;
+    min-height: 72px;
+  }
+
+  .cg__sub-image {
+    width: 52px;
+    height: 52px;
+  }
+
+  .cg__sub-images--double .cg__sub-image {
+    width: 42px;
+    height: 42px;
+  }
+
+  .cg__sub-images--double {
+    gap: 3px;
+  }
+}

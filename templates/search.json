@@ -1,0 +1,45 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-search",
+      "settings": {
+        "show_search_title": true,
+        "heading_size": "h1",
+        "show_search_input": true,
+        "heading_align": "text-center",
+        "products_per_page": 16,
+        "card_size_mobile": "small",
+        "card_size": "medium",
+        "show_in_stock": true,
+        "show_layout_toggle": true,
+        "enable_filtering": true,
+        "filters_open_lg": true,
+        "stick_on_scroll": true,
+        "show_filter_counts": true,
+        "expand_filters": true,
+        "max_filter_options": 7,
+        "enable_sorting": true,
+        "sort_first": true,
+        "show_article_featured_image": true,
+        "show_article_tags": false,
+        "show_article_excerpt": false,
+        "show_article_author": true,
+        "show_article_date": true,
+        "show_page_date": true,
+        "show_page_excerpt": true
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

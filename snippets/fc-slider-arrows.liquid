@@ -1,0 +1,17 @@
+{%- comment -%}
+  Parameters:
+  - controls_id {String} - value for both buttons' aria-controls attribute.
+{%- endcomment -%}
+
+{%- if settings.slider_show_arrows != 'never' -%}
+  <div class="slider-nav fc-slider-arrows slide-nav--inline justify-between items-center absolute top-0 h-full slider-nav--show-on-hover no-hover-hidden hidden md:flex no-js-hidden">
+    <button type="button" class="slider-nav__btn tap-target tap-target--left btn has-ltr-icon" name="prev" aria-controls="{{ controls_id }}">
+      <span class="visually-hidden">{{ 'general.slider.previous' | t }}</span>
+      {%- render 'icon-chevron-left' -%}
+    </button>
+    <button type="button" class="slider-nav__btn tap-target tap-target--right btn has-ltr-icon" name="next" aria-controls="{{ controls_id }}">
+      <span class="visually-hidden">{{ 'general.slider.next' | t }}</span>
+      {%- render 'icon-chevron-right' -%}
+    </button>
+  </div>
+{%- endif -%}
